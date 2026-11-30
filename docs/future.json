@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:56:13.517Z",
+  "generatedAt": "2026-11-30T09:39:25.531Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -212,14 +212,14 @@
     "jungwonho": 63,
     "kangnam": 63,
     "keoyang": 63,
-    "kingstar": 22,
-    "kingstarho": 22,
-    "ksnaksi": 22,
-    "ktg": 22,
-    "lucy": 22,
-    "lukina": 22,
-    "luna": 22,
-    "macgyver": 22,
+    "kingstar": 63,
+    "kingstarho": 63,
+    "ksnaksi": 63,
+    "ktg": 63,
+    "lucy": 63,
+    "lukina": 63,
+    "luna": 63,
+    "macgyver": 63,
     "madoross": 22,
     "manmul": 22,
     "marineho": 22,
@@ -58891,7 +58891,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61486,7 +61486,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63620,7 +63620,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65593,7 +65593,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -67543,7 +67543,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69137,7 +69137,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -70711,7 +70711,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -72305,7 +72305,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -74042,7 +74042,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -75886,7 +75886,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -77566,7 +77566,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -79246,7 +79246,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -80966,7 +80966,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -82728,7 +82728,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -84761,7 +84761,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -86789,9 +86789,9 @@
       "species": "광어·우럭·농어",
       "tide": "무시",
       "status": "open",
-      "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -88510,7 +88510,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -90168,7 +90168,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -91785,7 +91785,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -93360,7 +93360,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -94935,7 +94935,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -96615,7 +96615,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -98378,7 +98378,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -100121,7 +100121,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -101801,7 +101801,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -103481,7 +103481,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -105161,7 +105161,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -106547,7 +106547,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -107975,7 +107975,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -109524,7 +109524,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -110972,7 +110972,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
     },
