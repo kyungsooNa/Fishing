@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:22:09.285Z",
+  "generatedAt": "2026-12-04T16:52:47.126Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -240,14 +240,14 @@
     "poseidon": 58,
     "princeho": 58,
     "pro": 58,
-    "redfox": 22,
-    "redpulsegs": 22,
-    "richard": 22,
-    "rise": 22,
-    "rkclgh": 22,
-    "rosemary": 22,
-    "samdeok": 22,
-    "seamanho": 22,
+    "redfox": 58,
+    "redpulsegs": 58,
+    "richard": 58,
+    "rise": 58,
+    "rkclgh": 58,
+    "rosemary": 58,
+    "samdeok": 58,
+    "seamanho": 58,
     "seo": 22,
     "seongyeon": 22,
     "sharkmarine": 22,
@@ -5608,7 +5608,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 광어,우럭 / 다운샷,생미끼,선상 운항시간 : 07:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -6259,7 +6259,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -11569,7 +11569,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 주꾸미 / 다운샷,선상,캐스팅 운항시간 : 08:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -12179,7 +12179,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -17553,7 +17553,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 08:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -18163,7 +18163,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -23156,7 +23156,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 08:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -23745,7 +23745,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -29372,7 +29372,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 08:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -29940,7 +29940,7 @@
       "status": "open",
       "statusText": "뉴미라클호 바로예약 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -32092,8 +32092,8 @@
       "species": "문어",
       "tide": "1물",
       "status": "open",
-      "statusText": "리차드호 바로예약 어종 : 문어 / 루어,선상 운항시간 : 06:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/9명",
-      "seatsLeft": 11,
+      "statusText": "리차드호 바로예약 어종 : 문어 / 루어,선상 운항시간 : 06:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리8명예약/12명",
+      "seatsLeft": 8,
       "seatsTotal": 20,
       "price": null,
       "url": "https://richard.sunsang24.com/ship/schedule_fleet/202701"
