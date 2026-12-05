@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:37:33.282Z",
+  "generatedAt": "2026-12-05T23:03:59.127Z",
   "horizonDays": 90,
   "cursors": {
     "7": 86,
@@ -223,13 +223,13 @@
     "madoross": 22,
     "manmul": 22,
     "marineho": 22,
-    "mfish": 86,
-    "miracle": 86,
-    "muldori": 86,
-    "nara": 86,
-    "newhanlyo": 86,
+    "mfish": 22,
+    "miracle": 22,
+    "muldori": 22,
+    "nara": 22,
+    "newhanlyo": 22,
     "newsky": 22,
-    "newtaejinho": 86,
+    "newtaejinho": 22,
     "ninedragon": 86,
     "np": 86,
     "nurifish": 22,
@@ -5530,7 +5530,7 @@
       "status": "open",
       "statusText": "미라클호 바로예약 어종 : 감성돔 / 선상,어초,흘림 찌낚시 운항시간 : 08:00 ~ 17:00 입금완료 예약완료 취소대기 취소완료 예약대기 출조대기 남은자리8명",
       "seatsLeft": 8,
-      "seatsTotal": 8,
+      "seatsTotal": null,
       "price": null,
       "url": "https://miracle.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -11493,7 +11493,7 @@
       "status": "open",
       "statusText": "미라클호 바로예약 어종 : 감성돔 / 선상,어초,흘림 찌낚시 운항시간 : 08:00 ~ 17:00 입금완료 예약완료 취소대기 취소완료 예약대기 출조대기 남은자리8명",
       "seatsLeft": 8,
-      "seatsTotal": 8,
+      "seatsTotal": null,
       "price": null,
       "url": "https://miracle.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -17075,7 +17075,7 @@
       "status": "open",
       "statusText": "미라클호 바로예약 어종 : 감성돔 / 선상,어초,흘림 찌낚시 운항시간 : 08:00 ~ 17:00 입금완료 예약완료 취소대기 취소완료 예약대기 출조대기 남은자리8명",
       "seatsLeft": 8,
-      "seatsTotal": 8,
+      "seatsTotal": null,
       "price": null,
       "url": "https://miracle.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -23270,7 +23270,7 @@
       "status": "open",
       "statusText": "미라클호 바로예약 어종 : 감성돔 / 선상,어초,흘림 찌낚시 운항시간 : 08:00 ~ 17:00 입금완료 예약완료 취소대기 취소완료 예약대기 출조대기 남은자리8명",
       "seatsLeft": 8,
-      "seatsTotal": 8,
+      "seatsTotal": null,
       "price": null,
       "url": "https://miracle.sunsang24.com/ship/schedule_fleet/202612"
     },
