@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:40:07.552Z",
+  "generatedAt": "2026-12-06T02:41:01.829Z",
   "horizonDays": 90,
   "cursors": {
     "7": 86,
@@ -239,13 +239,13 @@
     "pigho": 22,
     "poseidon": 22,
     "princeho": 86,
-    "pro": 86,
-    "redfox": 86,
-    "redpulsegs": 86,
-    "richard": 86,
-    "rise": 86,
-    "rkclgh": 86,
-    "rosemary": 86,
+    "pro": 22,
+    "redfox": 22,
+    "redpulsegs": 22,
+    "richard": 22,
+    "rise": 22,
+    "rkclgh": 22,
+    "rosemary": 22,
     "samdeok": 86,
     "seamanho": 86,
     "seo": 86,
@@ -3868,7 +3868,7 @@
       "status": "open",
       "statusText": "레드폭스호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redfox.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -9810,7 +9810,7 @@
       "status": "open",
       "statusText": "레드폭스호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redfox.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -15477,7 +15477,7 @@
       "status": "open",
       "statusText": "레드폭스호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redfox.sunsang24.com/ship/schedule_fleet/202612"
     },
@@ -21585,7 +21585,7 @@
       "status": "open",
       "statusText": "레드폭스호 바로예약 어종 : 주꾸미 / 선상 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://redfox.sunsang24.com/ship/schedule_fleet/202612"
     },
