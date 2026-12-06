@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:06:01.955Z",
+  "generatedAt": "2026-12-06T19:07:00.330Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -128,14 +128,14 @@
     "veteranfishing": 56,
     "viking": 56,
     "vtrfishing": 56,
-    "wangnuni": 22,
-    "welcome": 22,
-    "yejiqueen": 57,
-    "yeongjae": 22,
-    "yong": 22,
-    "yongma": 22,
-    "ysoceanstar": 22,
-    "yurimho": 22,
+    "wangnuni": 56,
+    "welcome": 56,
+    "yejiqueen": 84,
+    "yeongjae": 56,
+    "yong": 56,
+    "yongma": 56,
+    "ysoceanstar": 56,
+    "yurimho": 56,
     "eungabi": 22,
     "ocpro": 22,
     "supernova": 22,
@@ -4795,8 +4795,8 @@
       "species": "갑오징어",
       "tide": "13물",
       "status": "open",
-      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/4명",
-      "seatsLeft": 14,
+      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/5명",
+      "seatsLeft": 13,
       "seatsTotal": 18,
       "price": null,
       "url": "https://welcome.sunsang24.com/ship/schedule_fleet/202612"
@@ -10377,8 +10377,8 @@
       "species": "갑오징어",
       "tide": "14물",
       "status": "open",
-      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/5명",
-      "seatsLeft": 13,
+      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/6명",
+      "seatsLeft": 12,
       "seatsTotal": 18,
       "price": null,
       "url": "https://welcome.sunsang24.com/ship/schedule_fleet/202612"
@@ -20616,8 +20616,8 @@
       "species": "가자미",
       "tide": "1물",
       "status": "open",
-      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/8명",
-      "seatsLeft": 12,
+      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/15명",
+      "seatsLeft": 5,
       "seatsTotal": 20,
       "price": null,
       "url": "https://yongma.sunsang24.com/ship/schedule_fleet/202701"
@@ -23547,8 +23547,8 @@
       "species": "가자미",
       "tide": "2물",
       "status": "open",
-      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
-      "seatsLeft": 14,
+      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/10명",
+      "seatsLeft": 10,
       "seatsTotal": 20,
       "price": null,
       "url": "https://yongma.sunsang24.com/ship/schedule_fleet/202701"
@@ -24528,7 +24528,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26899,7 +26899,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29267,7 +29267,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30630,8 +30630,8 @@
       "species": "가자미",
       "tide": "5물",
       "status": "open",
-      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
-      "seatsLeft": 18,
+      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/4명",
+      "seatsLeft": 16,
       "seatsTotal": 20,
       "price": null,
       "url": "https://yongma.sunsang24.com/ship/schedule_fleet/202701"
@@ -31197,7 +31197,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33105,7 +33105,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34992,7 +34992,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39097,7 +39097,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41153,7 +41153,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43147,7 +43147,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45181,7 +45181,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47256,7 +47256,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49541,7 +49541,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51863,9 +51863,9 @@
       "species": "참돔",
       "tide": "1물",
       "status": "open",
-      "statusText": "오션스타3호 바로예약 어종 : 참돔 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "오션스타3호 바로예약 어종 : 참돔 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/4명",
+      "seatsLeft": 16,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -53857,7 +53857,7 @@
       "status": "closed",
       "statusText": "오션스타3호 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 18명",
       "seatsLeft": 0,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55283,8 +55283,8 @@
       "species": "가자미",
       "tide": "2물",
       "status": "open",
-      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
+      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
       "seatsTotal": 20,
       "price": null,
       "url": "https://yongma.sunsang24.com/ship/schedule_fleet/202701"
@@ -55830,7 +55830,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57762,7 +57762,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59652,7 +59652,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60994,8 +60994,8 @@
       "species": "가자미",
       "tide": "5물",
       "status": "open",
-      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
-      "seatsLeft": 19,
+      "statusText": "용마호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
       "seatsTotal": 20,
       "price": null,
       "url": "https://yongma.sunsang24.com/ship/schedule_fleet/202701"
@@ -61521,7 +61521,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63515,7 +63515,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65530,7 +65530,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -67587,7 +67587,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69603,7 +69603,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -71577,7 +71577,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -73551,7 +73551,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -75251,7 +75251,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -76972,7 +76972,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -78814,7 +78814,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -80577,7 +80577,7 @@
       "status": "open",
       "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
     },
