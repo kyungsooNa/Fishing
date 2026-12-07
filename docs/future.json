@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:26:36.355Z",
+  "generatedAt": "2026-12-07T23:27:31.142Z",
   "horizonDays": 90,
   "cursors": {
     "7": 83,
@@ -181,13 +181,13 @@
     "gagaho": 22,
     "galchiho": 22,
     "gdcompany": 22,
-    "genieyonghan": 84,
-    "giant": 84,
-    "goaraho": 84,
-    "gonghyeonjin": 84,
-    "gosu": 84,
-    "gsseven": 84,
-    "gudiho": 84,
+    "genieyonghan": 22,
+    "giant": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
+    "gudiho": 22,
     "gukbo": 56,
     "gull": 84,
     "gundam": 84,
@@ -263,7 +263,7 @@
     "napoliho": 64,
     "bumblebee": 64,
     "eagleho": 57,
-    "goldatsr": 56
+    "goldatsr": 83
   },
   "trips": [
     {
@@ -3402,9 +3402,9 @@
       "hours": 8,
       "species": "대구",
       "tide": "14물",
-      "status": "open",
-      "statusText": "금성호 바로예약 어종 : 대구 / 선상,지깅 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/3명",
-      "seatsLeft": 7,
+      "status": "closed",
+      "statusText": "금성호 대기하기 어종 : 대구 / 선상,지깅 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 10명 예약/10명",
+      "seatsLeft": 0,
       "seatsTotal": 10,
       "price": null,
       "url": "https://goldatsr.sunsang24.com/ship/schedule_fleet/202612"
