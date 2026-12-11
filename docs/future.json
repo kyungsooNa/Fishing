@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:22:59.794Z",
+  "generatedAt": "2026-12-11T01:24:19.014Z",
   "horizonDays": 90,
   "cursors": {
     "7": 80,
@@ -154,14 +154,14 @@
     "art": 80,
     "asiaho": 80,
     "badalove": 80,
-    "baekya": 53,
-    "bigboss24": 53,
-    "bluefc": 53,
-    "boas": 81,
-    "boss": 81,
-    "busung": 81,
-    "chambada": 81,
-    "cherryfish": 81,
+    "baekya": 80,
+    "bigboss24": 80,
+    "bluefc": 80,
+    "boas": 22,
+    "boss": 22,
+    "busung": 22,
+    "chambada": 22,
+    "cherryfish": 22,
     "chf": 81,
     "cjh": 81,
     "d": 81,
@@ -1742,8 +1742,8 @@
       "species": "돌돔·열기",
       "tide": "2물",
       "status": "open",
-      "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
-      "seatsLeft": 19,
+      "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명예약/3명",
+      "seatsLeft": 17,
       "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
@@ -1975,7 +1975,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -1996,7 +1996,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -2332,7 +2332,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -2668,7 +2668,7 @@
       "status": "open",
       "statusText": "체리피쉬호 바로예약 어종 : 부시리,방어 / 지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명",
       "seatsLeft": 11,
-      "seatsTotal": null,
+      "seatsTotal": 11,
       "price": null,
       "url": "https://cherryfish.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4718,7 +4718,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4970,7 +4970,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4991,7 +4991,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5348,7 +5348,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5642,7 +5642,7 @@
       "status": "open",
       "statusText": "체리피쉬호 바로예약 어종 : 부시리,방어 / 지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명",
       "seatsLeft": 11,
-      "seatsTotal": null,
+      "seatsTotal": 11,
       "price": null,
       "url": "https://cherryfish.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7550,7 +7550,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7802,7 +7802,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7823,7 +7823,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -8159,7 +8159,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10443,7 +10443,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10569,7 +10569,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10590,7 +10590,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12834,7 +12834,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12960,7 +12960,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12981,7 +12981,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15120,7 +15120,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15246,7 +15246,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15267,7 +15267,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17446,7 +17446,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17572,7 +17572,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17593,7 +17593,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19834,7 +19834,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19960,7 +19960,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19981,7 +19981,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20924,8 +20924,8 @@
       "species": "갑오징어",
       "tide": "9물",
       "status": "open",
-      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/1명",
-      "seatsLeft": 15,
+      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/6명",
+      "seatsLeft": 10,
       "seatsTotal": 16,
       "price": null,
       "url": "https://baekya.sunsang24.com/ship/schedule_fleet/202701"
@@ -22390,7 +22390,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22516,7 +22516,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22537,7 +22537,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24887,7 +24887,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25013,7 +25013,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25034,7 +25034,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27258,7 +27258,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 방어 / 지깅 운항시간 : 04:50 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27382,8 +27382,8 @@
       "species": "방어",
       "tide": "12물",
       "status": "open",
-      "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
-      "seatsLeft": 15,
+      "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/3명",
+      "seatsLeft": 12,
       "seatsTotal": 15,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
@@ -27405,7 +27405,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29838,7 +29838,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29859,7 +29859,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31997,7 +31997,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32249,7 +32249,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32270,7 +32270,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34681,7 +34681,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34933,7 +34933,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34954,7 +34954,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35269,7 +35269,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37677,7 +37677,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37698,7 +37698,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37971,7 +37971,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40130,7 +40130,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40151,7 +40151,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40445,7 +40445,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42333,7 +42333,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42606,7 +42606,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42900,7 +42900,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44643,7 +44643,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44895,7 +44895,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44916,7 +44916,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45210,7 +45210,7 @@
       "status": "open",
       "statusText": "참바다호 바로예약 어종 : 우럭 / 똥침,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://chambada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46974,7 +46974,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47226,7 +47226,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47247,7 +47247,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49179,7 +49179,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49431,7 +49431,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49452,7 +49452,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51551,7 +51551,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51803,7 +51803,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51824,7 +51824,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -53944,7 +53944,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54196,7 +54196,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54217,7 +54217,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56231,7 +56231,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56483,7 +56483,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56504,7 +56504,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58457,7 +58457,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58709,7 +58709,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58730,7 +58730,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60620,7 +60620,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60872,7 +60872,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60893,7 +60893,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -62783,7 +62783,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63035,7 +63035,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63056,7 +63056,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -64672,7 +64672,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -64924,7 +64924,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -64945,7 +64945,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -66582,7 +66582,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -66834,7 +66834,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -66855,7 +66855,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -68613,7 +68613,7 @@
       "status": "open",
       "statusText": "몬스터호 바로예약 어종 : 돌돔 , 쥐치 , 열기 ♡ 입금 : 예약 당일 입금 부탁 드리며 출항 3일전 미입금시 취소 될 수 있습니다. 아침 떡국 제공하니 식사 하시고 오시면 안돼요. 어종 : 열기,돌돔 / 선상,어초 운항시간 : 04:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -68865,7 +68865,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -68886,7 +68886,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -70838,7 +70838,7 @@
       "status": "open",
       "statusText": "녹동보스호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
       "seatsLeft": 15,
-      "seatsTotal": 15,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -70859,7 +70859,7 @@
       "status": "open",
       "statusText": "자유호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://boss.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -75747,8 +75747,8 @@
       "species": "갑오징어",
       "tide": "4물",
       "status": "open",
-      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
-      "seatsLeft": 16,
+      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/1명",
+      "seatsLeft": 15,
       "seatsTotal": 16,
       "price": null,
       "url": "https://baekya.sunsang24.com/ship/schedule_fleet/202702"
@@ -77028,8 +77028,8 @@
       "species": "갑오징어",
       "tide": "5물",
       "status": "open",
-      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
-      "seatsLeft": 16,
+      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/1명",
+      "seatsLeft": 15,
       "seatsTotal": 16,
       "price": null,
       "url": "https://baekya.sunsang24.com/ship/schedule_fleet/202702"
@@ -89587,8 +89587,8 @@
       "species": "갑오징어",
       "tide": "14물",
       "status": "open",
-      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
-      "seatsLeft": 16,
+      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/1명",
+      "seatsLeft": 15,
       "seatsTotal": 16,
       "price": null,
       "url": "https://baekya.sunsang24.com/ship/schedule_fleet/202702"
@@ -102413,8 +102413,8 @@
       "species": "갑오징어",
       "tide": "6물",
       "status": "open",
-      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
-      "seatsLeft": 16,
+      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/3명",
+      "seatsLeft": 13,
       "seatsTotal": 16,
       "price": null,
       "url": "https://baekya.sunsang24.com/ship/schedule_fleet/202702"
@@ -104467,8 +104467,8 @@
       "species": "갑오징어",
       "tide": "7물",
       "status": "open",
-      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
-      "seatsLeft": 16,
+      "statusText": "백야호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 07:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/3명",
+      "seatsLeft": 13,
       "seatsTotal": 16,
       "price": null,
       "url": "https://baekya.sunsang24.com/ship/schedule_fleet/202702"
