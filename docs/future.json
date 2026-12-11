@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:30:09.145Z",
+  "generatedAt": "2026-12-11T16:31:32.581Z",
   "horizonDays": 90,
   "cursors": {
     "7": 80,
@@ -185,14 +185,14 @@
     "giant": 22,
     "goaraho": 22,
     "gonghyeonjin": 22,
-    "gosu": 81,
-    "gsseven": 81,
-    "gudiho": 81,
-    "gukbo": 53,
-    "gull": 81,
-    "gundam": 81,
-    "gunsannaksi": 81,
-    "gyeongjuho": 81,
+    "gosu": 22,
+    "gsseven": 22,
+    "gudiho": 22,
+    "gukbo": 79,
+    "gull": 22,
+    "gundam": 22,
+    "gunsannaksi": 22,
+    "gyeongjuho": 22,
     "haemaho": 81,
     "hanareum": 81,
     "hanbada": 53,
@@ -1324,7 +1324,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -3379,8 +3379,8 @@
       "species": "대구",
       "tide": "4물",
       "status": "open",
-      "statusText": "경주호 바로예약 어종 : 대구 / 선상,지깅 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/1명",
-      "seatsLeft": 10,
+      "statusText": "경주호 바로예약 어종 : 대구 / 선상,지깅 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/2명",
+      "seatsLeft": 9,
       "seatsTotal": 11,
       "price": null,
       "url": "https://gyeongjuho.sunsang24.com/ship/schedule_fleet/202701"
@@ -4198,7 +4198,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6986,7 +6986,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9398,7 +9398,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11705,7 +11705,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14052,7 +14052,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16461,7 +16461,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19038,7 +19038,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19099,8 +19099,8 @@
       "species": "광어·우럭·열기",
       "tide": "9물",
       "status": "open",
-      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
-      "seatsLeft": 14,
+      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/9명",
+      "seatsLeft": 11,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gull.sunsang24.com/ship/schedule_fleet/202701"
@@ -21556,7 +21556,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21617,8 +21617,8 @@
       "species": "광어·우럭·열기",
       "tide": "10물",
       "status": "open",
-      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
+      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
+      "seatsLeft": 14,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gull.sunsang24.com/ship/schedule_fleet/202701"
@@ -23948,7 +23948,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26423,7 +26423,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28875,7 +28875,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31314,6 +31314,26 @@
       "urlDated": true
     },
     {
+      "siteId": "gunsannaksi",
+      "siteName": "챔피언호",
+      "boat": "범고래호",
+      "port": "전북 군산 비응항",
+      "phone": null,
+      "date": "2027-01-15",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "우럭",
+      "tide": "조금",
+      "status": "open",
+      "statusText": "범고래호 (일정-1) 바로예약 어종 : 우럭 / 선상,어초,침선 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
+    },
+    {
       "siteId": "tamra",
       "siteName": "탐라호",
       "boat": "탐라호",
@@ -31580,7 +31600,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34345,7 +34365,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34364,8 +34384,8 @@
       "species": "우럭·열기",
       "tide": "무시",
       "status": "open",
-      "statusText": "인해호 바로예약 어종이 변경될 수 있습니다★출조에 필요한 모든 물품은 출조점에 있습니다★자세한 출조안내는 출조 전일 17시경 정실장이 카톡으로 발송합니다☎문의:깡슨장010.5480.6040 / 정실장010.9882.3088밴드https://band.us/@inhaefishing 어종 : 우럭,열기 / 생미끼,선상,어초,침선 운항시간 : 04:00 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/7명",
-      "seatsLeft": 13,
+      "statusText": "인해호 바로예약 어종이 변경될 수 있습니다★출조에 필요한 모든 물품은 출조점에 있습니다★자세한 출조안내는 출조 전일 17시경 정실장이 카톡으로 발송합니다☎문의:깡슨장010.5480.6040 / 정실장010.9882.3088밴드https://band.us/@inhaefishing 어종 : 우럭,열기 / 생미끼,선상,어초,침선 운항시간 : 04:00 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/10명",
+      "seatsLeft": 10,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
@@ -35624,8 +35644,8 @@
       "species": "주꾸미",
       "tide": "1물",
       "status": "open",
-      "statusText": "건담호 바로예약 어종 : 주꾸미 / 루어,선상 운항시간 : 07:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
-      "seatsLeft": 21,
+      "statusText": "건담호 바로예약 어종 : 주꾸미 / 루어,선상 운항시간 : 07:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명예약/1명",
+      "seatsLeft": 20,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gundam.sunsang24.com/ship/schedule_fleet/202701"
@@ -36819,7 +36839,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39295,7 +39315,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40594,9 +40614,9 @@
       "hours": 7,
       "species": "열기",
       "tide": "3물",
-      "status": "open",
-      "statusText": "경주호 바로예약 어종 : 황열기,임연수어 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/3명",
-      "seatsLeft": 7,
+      "status": "few",
+      "statusText": "경주호 바로예약 어종 : 황열기,임연수어 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/8명",
+      "seatsLeft": 2,
       "seatsTotal": 10,
       "price": null,
       "url": "https://gyeongjuho.sunsang24.com/ship/schedule_fleet/202701"
@@ -41626,7 +41646,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43978,7 +43998,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46204,7 +46224,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48597,7 +48617,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51011,7 +51031,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52269,8 +52289,8 @@
       "species": "열기",
       "tide": "8물",
       "status": "few",
-      "statusText": "경주호 바로예약 어종 : 황열기,임연수어 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/8명",
-      "seatsLeft": 2,
+      "statusText": "경주호 바로예약 어종 : 황열기,임연수어 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리1명예약/9명",
+      "seatsLeft": 1,
       "seatsTotal": 10,
       "price": null,
       "url": "https://gyeongjuho.sunsang24.com/ship/schedule_fleet/202701"
@@ -53319,7 +53339,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54577,9 +54597,9 @@
       "species": "열기",
       "tide": "9물",
       "status": "open",
-      "statusText": "경주호 바로예약 어종 : 황열기,임연수어 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
-      "seatsLeft": 10,
-      "seatsTotal": 11,
+      "statusText": "경주호 바로예약 어종 : 황열기,임연수어 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/4명",
+      "seatsLeft": 6,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://gyeongjuho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55566,7 +55586,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57750,7 +57770,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59934,7 +59954,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61844,7 +61864,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63775,7 +63795,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65827,7 +65847,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -67842,7 +67862,7 @@
       "status": "open",
       "statusText": "뉴라이브호 바로예약 어종 : 광어,우럭,노래미, / 어초,침선출조3일전부터 환불불가 인원충족시 환불해드립니다, 어종 : 광어,우럭,노래미 / 똥침,생미끼,선상,어초,침선 운항시간 : 04:00 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
     },
