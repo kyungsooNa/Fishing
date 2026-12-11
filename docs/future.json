@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:35:45.852Z",
+  "generatedAt": "2026-12-11T16:37:15.225Z",
   "horizonDays": 90,
   "cursors": {
     "7": 80,
@@ -217,14 +217,14 @@
     "ksnaksi": 22,
     "ktg": 22,
     "lucy": 22,
-    "lukina": 81,
-    "luna": 81,
-    "macgyver": 81,
-    "madoross": 81,
-    "manmul": 81,
-    "marineho": 81,
-    "mfish": 81,
-    "miracle": 81,
+    "lukina": 22,
+    "luna": 22,
+    "macgyver": 22,
+    "madoross": 22,
+    "manmul": 22,
+    "marineho": 22,
+    "mfish": 22,
+    "miracle": 22,
     "muldori": 81,
     "nara": 81,
     "newhanlyo": 81,
@@ -2248,7 +2248,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -2353,7 +2353,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -3235,7 +3235,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5101,7 +5101,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5206,7 +5206,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6046,7 +6046,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7847,7 +7847,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -8729,7 +8729,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10238,7 +10238,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11099,7 +11099,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12545,7 +12545,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13385,7 +13385,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14913,7 +14913,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15753,7 +15753,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17322,7 +17322,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17406,7 +17406,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -18204,7 +18204,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19899,7 +19899,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19983,7 +19983,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20802,7 +20802,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22396,7 +22396,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23257,7 +23257,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24788,7 +24788,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25649,7 +25649,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27263,7 +27263,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28124,7 +28124,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29715,7 +29715,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29799,7 +29799,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30597,7 +30597,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32482,7 +32482,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32587,7 +32587,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33385,7 +33385,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34783,8 +34783,8 @@
       "species": "우럭",
       "tide": "무시",
       "status": "open",
-      "statusText": "무야호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/5명",
-      "seatsLeft": 14,
+      "statusText": "무야호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/8명",
+      "seatsLeft": 11,
       "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202701"
@@ -35205,7 +35205,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35310,7 +35310,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36150,7 +36150,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37700,7 +37700,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37805,7 +37805,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38645,7 +38645,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40176,7 +40176,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40281,7 +40281,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41079,7 +41079,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42486,7 +42486,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43389,7 +43389,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44817,7 +44817,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45699,7 +45699,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47043,7 +47043,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47925,7 +47925,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49436,7 +49436,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -50318,7 +50318,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51871,7 +51871,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51955,7 +51955,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52795,7 +52795,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54179,7 +54179,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54263,7 +54263,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55103,7 +55103,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56405,7 +56405,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57287,7 +57287,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58589,7 +58589,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59471,7 +59471,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60773,7 +60773,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61655,7 +61655,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -62683,7 +62683,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63565,7 +63565,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -64635,7 +64635,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65517,7 +65517,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -66687,7 +66687,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -66792,7 +66792,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -67632,7 +67632,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -68681,7 +68681,7 @@
       "status": "open",
       "statusText": "마도로스호 바로예약 예약완료는 선비 입금순 입니다별도 통보 없이 진행되는 점 양해 부탁드립니다2.날짜변경, 인원변경 시 환불규정에 준함(출조 이틀 전 한명 못갑니다출조 이틀전 다음날로 바꿔주세요이거 안됩니다..)3. 4인 이상 단체예약 시 환불규정 7일로 적용( 단체 예약자 분들 하루 이틀전에 취소하시면 영업에 타격이 큽니다)환불규정 출조 2일 전 취소 환불 불가(단체 7일 전)출조 3일 전 취소 50% 환불(단체 8일 전)출조 4일 전 취소 100% 환불(단체 9일 전)자리배정1.연박2.4인이상단체 인원많은순 일열배정 어종 : 참돔 / 루어,타이라바 운항시간 : 06:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -68786,7 +68786,7 @@
       "status": "open",
       "statusText": "악바리호 바로예약 어종 : 광어,우럭,참우럭,열기 / 다운샷,루어,생미끼,어초,지깅,침선 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": 50,
       "price": 150000,
       "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69626,7 +69626,7 @@
       "status": "open",
       "statusText": "루나호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 14:30 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://luna.sunsang24.com/ship/schedule_fleet/202701"
     },
