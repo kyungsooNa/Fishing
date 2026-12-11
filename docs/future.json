@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:58:01.355Z",
+  "generatedAt": "2026-12-11T01:15:32.130Z",
   "horizonDays": 90,
   "cursors": {
     "7": 53,
@@ -8,13 +8,13 @@
     "mansu": 78,
     "smgfishing": 80,
     "lureschool": 78,
-    "specialdream": 54,
+    "specialdream": 80,
     "jstar": 71,
-    "stallone": 53,
+    "stallone": 80,
     "teamhanpro": 71,
-    "star": 53,
+    "star": 80,
     "blackpig": 78,
-    "stealth": 53,
+    "stealth": 80,
     "healing": 78,
     "daejinmcp": 57,
     "hanpro": 78,
@@ -113,9 +113,9 @@
     "yjong": 85,
     "yongsa": 78,
     "ysho": 71,
-    "sunghoon": 53,
-    "sunstarho": 53,
-    "taeanfishing": 53,
+    "sunghoon": 80,
+    "sunstarho": 80,
+    "taeanfishing": 80,
     "taegeukho": 53,
     "taesung": 53,
     "tamra": 53,
@@ -255,7 +255,7 @@
     "sinara": 80,
     "sinjinho": 80,
     "skyho": 80,
-    "sseondeo": 53,
+    "sseondeo": 80,
     "myway": 58,
     "monster": 71,
     "ssfish": 71,
@@ -1597,7 +1597,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -1847,8 +1847,8 @@
       "species": "방어",
       "tide": "2물",
       "status": "open",
-      "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/8명",
-      "seatsLeft": 9,
+      "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/10명",
+      "seatsLeft": 7,
       "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
@@ -4508,7 +4508,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7319,7 +7319,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -8282,10 +8282,10 @@
       "hours": 10,
       "species": "우럭",
       "tide": "3물",
-      "status": "open",
-      "statusText": "어해루2호 바로예약 어종 : 우럭 / 똥침,생미끼,선상,어초 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/5명",
-      "seatsLeft": 12,
-      "seatsTotal": 17,
+      "status": "closed",
+      "statusText": "어해루2호 어종 : 우럭 / 똥침,생미끼,선상,어초 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 점검일",
+      "seatsLeft": null,
+      "seatsTotal": null,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10044,7 +10044,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12393,7 +12393,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14637,7 +14637,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16921,7 +16921,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19267,7 +19267,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21781,7 +21781,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22052,8 +22052,8 @@
       "species": "방어",
       "tide": "10물",
       "status": "open",
-      "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/4명",
-      "seatsLeft": 13,
+      "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/3명",
+      "seatsLeft": 14,
       "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
@@ -22094,8 +22094,8 @@
       "species": "갑오징어",
       "tide": "10물",
       "status": "open",
-      "statusText": "스페셜드림 7호 바로예약 어종 : 갑오징어 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/7명",
-      "seatsLeft": 13,
+      "statusText": "스페셜드림 7호 바로예약 어종 : 갑오징어 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/10명",
+      "seatsLeft": 10,
       "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
@@ -24236,7 +24236,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24509,7 +24509,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26565,7 +26565,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26838,7 +26838,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28977,7 +28977,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29250,7 +29250,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31346,7 +31346,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31619,7 +31619,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33988,7 +33988,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34261,7 +34261,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36690,7 +36690,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39101,7 +39101,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41494,7 +41494,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41767,7 +41767,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43762,7 +43762,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44035,7 +44035,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46051,7 +46051,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46324,7 +46324,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48214,7 +48214,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48487,7 +48487,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -50544,7 +50544,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -50817,7 +50817,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52895,7 +52895,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55120,7 +55120,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55393,7 +55393,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57304,7 +57304,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57577,7 +57577,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59425,7 +59425,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59698,7 +59698,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61546,7 +61546,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61819,7 +61819,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63393,7 +63393,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63666,7 +63666,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65261,7 +65261,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65534,7 +65534,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -67184,9 +67184,9 @@
       "hours": 12.5,
       "species": "우럭",
       "tide": "조금",
-      "status": "closed",
-      "statusText": "자연호 대기하기 어종 : 우럭 운항시간 : 03:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명 예약/20명",
-      "seatsLeft": 0,
+      "status": "few",
+      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리1명예약/19명",
+      "seatsLeft": 1,
       "seatsTotal": 20,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202701"
@@ -67250,7 +67250,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69202,7 +69202,7 @@
       "status": "open",
       "statusText": "스텔스호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://stealth.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69454,7 +69454,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -76043,8 +76043,8 @@
       "species": "우럭",
       "tide": "5물",
       "status": "open",
-      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/14명",
-      "seatsLeft": 6,
+      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/15명",
+      "seatsLeft": 5,
       "seatsTotal": 20,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202702"
@@ -87025,9 +87025,9 @@
       "hours": 12.3,
       "species": "우럭",
       "tide": "13물",
-      "status": "open",
-      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/14명",
-      "seatsLeft": 6,
+      "status": "few",
+      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리1명예약/19명",
+      "seatsLeft": 1,
       "seatsTotal": 20,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202702"
@@ -111918,8 +111918,8 @@
       "species": "갑오징어",
       "tide": "13물",
       "status": "open",
-      "statusText": "스페셜드림 7호 바로예약 어종 : 갑오징어 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/10명",
-      "seatsLeft": 10,
+      "statusText": "스페셜드림 7호 바로예약 어종 : 갑오징어 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/11명",
+      "seatsLeft": 9,
       "seatsTotal": 20,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202702"
