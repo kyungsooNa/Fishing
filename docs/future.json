@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:34:23.334Z",
+  "generatedAt": "2026-12-11T16:35:45.852Z",
   "horizonDays": 90,
   "cursors": {
     "7": 80,
@@ -209,14 +209,14 @@
     "jinpro": 22,
     "jjanggu": 22,
     "juliana": 22,
-    "jungwonho": 81,
-    "kangnam": 81,
-    "keoyang": 81,
-    "kingstar": 81,
-    "kingstarho": 81,
-    "ksnaksi": 81,
-    "ktg": 81,
-    "lucy": 81,
+    "jungwonho": 22,
+    "kangnam": 22,
+    "keoyang": 22,
+    "kingstar": 22,
+    "kingstarho": 22,
+    "ksnaksi": 22,
+    "ktg": 22,
+    "lucy": 22,
     "lukina": 81,
     "luna": 81,
     "macgyver": 81,
@@ -1660,7 +1660,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4513,7 +4513,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7301,7 +7301,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9713,7 +9713,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12020,7 +12020,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14367,7 +14367,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16776,7 +16776,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19353,7 +19353,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21871,7 +21871,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24263,7 +24263,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26738,7 +26738,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29190,7 +29190,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31915,7 +31915,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34680,7 +34680,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35875,8 +35875,8 @@
       "species": "광어·우럭·농어",
       "tide": "무시",
       "status": "open",
-      "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
-      "seatsLeft": 19,
+      "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
+      "seatsLeft": 20,
       "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202701"
@@ -37154,7 +37154,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39630,7 +39630,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41961,7 +41961,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44313,7 +44313,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46539,7 +46539,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48932,7 +48932,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51346,7 +51346,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -53654,7 +53654,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55901,7 +55901,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58085,7 +58085,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60269,7 +60269,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -62179,7 +62179,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -64110,7 +64110,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -66162,7 +66162,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -68156,7 +68156,7 @@
       "status": "open",
       "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
     },
