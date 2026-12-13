@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:41:22.654Z",
+  "generatedAt": "2026-12-13T13:42:44.230Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -114,14 +114,14 @@
     "yongsa": 78,
     "ysho": 71,
     "sunghoon": 78,
-    "sunstarho": 22,
-    "taeanfishing": 22,
-    "taegeukho": 22,
-    "taesung": 22,
-    "tamra": 22,
-    "thales": 22,
-    "tpho": 22,
-    "twin": 22,
+    "sunstarho": 78,
+    "taeanfishing": 78,
+    "taegeukho": 78,
+    "taesung": 78,
+    "tamra": 78,
+    "thales": 78,
+    "tpho": 78,
+    "twin": 78,
     "urbis": 22,
     "vancouver": 22,
     "venice": 22,
@@ -2338,7 +2338,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5210,7 +5210,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7748,7 +7748,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10202,7 +10202,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12717,7 +12717,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15315,7 +15315,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -18059,7 +18059,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20681,7 +20681,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23220,7 +23220,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25842,7 +25842,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28462,7 +28462,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31397,7 +31397,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34288,7 +34288,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36930,7 +36930,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39532,7 +39532,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41968,7 +41968,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44425,7 +44425,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46798,7 +46798,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49338,7 +49338,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51962,7 +51962,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54417,7 +54417,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56748,7 +56748,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59079,7 +59079,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61410,7 +61410,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63467,7 +63467,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -65566,7 +65566,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -67828,7 +67828,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69969,7 +69969,7 @@
       "status": "open",
       "statusText": "태성호 바로예약 어종 : 부시리,방어 / 루어,선상,지깅 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명",
       "seatsLeft": 12,
-      "seatsTotal": null,
+      "seatsTotal": 12,
       "price": null,
       "url": "https://taesung.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -72191,8 +72191,8 @@
       "species": "우럭",
       "tide": "2물",
       "status": "open",
-      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/15명",
-      "seatsLeft": 5,
+      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리4명예약/16명",
+      "seatsLeft": 4,
       "seatsTotal": 20,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202702"
@@ -76243,8 +76243,8 @@
       "species": "우럭",
       "tide": "5물",
       "status": "open",
-      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/15명",
-      "seatsLeft": 5,
+      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/14명",
+      "seatsLeft": 6,
       "seatsTotal": 20,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202702"
@@ -87792,9 +87792,9 @@
       "hours": 12.3,
       "species": "우럭",
       "tide": "13물",
-      "status": "few",
-      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리1명예약/19명",
-      "seatsLeft": 1,
+      "status": "open",
+      "statusText": "자연호 바로예약 어종 : 우럭 운항시간 : 03:40 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/14명",
+      "seatsLeft": 6,
       "seatsTotal": 20,
       "price": null,
       "url": "https://taeanfishing.sunsang24.com/ship/schedule_fleet/202702"
@@ -89687,6 +89687,26 @@
       "price": 90000,
       "url": "http://www.chungnamho.com/index.php?mid=bk&year=2027&month=2&day=14",
       "urlDated": true
+    },
+    {
+      "siteId": "tamra",
+      "siteName": "탐라호",
+      "boat": "탐라호",
+      "port": "강원 삼척 임원항",
+      "phone": "010-4431-1050",
+      "date": "2027-02-14",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "열기",
+      "tide": "조금",
+      "status": "open",
+      "statusText": "탐라호 바로예약 어종 : 열기 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/1명",
+      "seatsLeft": 7,
+      "seatsTotal": 8,
+      "price": null,
+      "url": "https://tamra.sunsang24.com/ship/schedule_fleet/202702"
     },
     {
       "siteId": "jinpro",
@@ -93447,6 +93467,26 @@
       "urlDated": true
     },
     {
+      "siteId": "tamra",
+      "siteName": "탐라호",
+      "boat": "탐라호",
+      "port": "강원 삼척 임원항",
+      "phone": "010-4431-1050",
+      "date": "2027-02-16",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "열기",
+      "tide": "2물",
+      "status": "open",
+      "statusText": "탐라호 바로예약 어종 : 열기 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/1명",
+      "seatsLeft": 7,
+      "seatsTotal": 8,
+      "price": null,
+      "url": "https://tamra.sunsang24.com/ship/schedule_fleet/202702"
+    },
+    {
       "siteId": "jinpro",
       "siteName": "1호",
       "boat": "3호",
@@ -95252,6 +95292,26 @@
       "urlDated": true
     },
     {
+      "siteId": "tamra",
+      "siteName": "탐라호",
+      "boat": "탐라호",
+      "port": "강원 삼척 임원항",
+      "phone": "010-4431-1050",
+      "date": "2027-02-17",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "열기",
+      "tide": "3물",
+      "status": "open",
+      "statusText": "탐라호 바로예약 어종 : 열기 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/1명",
+      "seatsLeft": 7,
+      "seatsTotal": 8,
+      "price": null,
+      "url": "https://tamra.sunsang24.com/ship/schedule_fleet/202702"
+    },
+    {
       "siteId": "jinpro",
       "siteName": "1호",
       "boat": "3호",
@@ -96951,6 +97011,26 @@
       "price": 90000,
       "url": "http://www.chungnamho.com/index.php?mid=bk&year=2027&month=2&day=18",
       "urlDated": true
+    },
+    {
+      "siteId": "tamra",
+      "siteName": "탐라호",
+      "boat": "탐라호",
+      "port": "강원 삼척 임원항",
+      "phone": "010-4431-1050",
+      "date": "2027-02-18",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "대구",
+      "tide": "4물",
+      "status": "open",
+      "statusText": "탐라호 바로예약 어종 : 대구 / 지깅 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/2명",
+      "seatsLeft": 6,
+      "seatsTotal": 8,
+      "price": null,
+      "url": "https://tamra.sunsang24.com/ship/schedule_fleet/202702"
     },
     {
       "siteId": "jinpro",
@@ -100917,6 +100997,26 @@
       "price": null,
       "url": "https://ilsin.thefishing.kr/index.php?mid=bk&year=2027&month=2&day=20",
       "urlDated": true
+    },
+    {
+      "siteId": "tamra",
+      "siteName": "탐라호",
+      "boat": "탐라호",
+      "port": "강원 삼척 임원항",
+      "phone": "010-4431-1050",
+      "date": "2027-02-20",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "대구",
+      "tide": "6물",
+      "status": "closed",
+      "statusText": "탐라호 대기하기 어종 : 대구 / 지깅 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 8명 예약/8명",
+      "seatsLeft": 0,
+      "seatsTotal": 8,
+      "price": null,
+      "url": "https://tamra.sunsang24.com/ship/schedule_fleet/202702"
     },
     {
       "siteId": "hanpro",
@@ -114808,6 +114908,26 @@
       "price": null,
       "url": "https://secretbus.thefishing.kr/index.php?mid=bk&year=2027&month=2&day=28",
       "urlDated": true
+    },
+    {
+      "siteId": "tamra",
+      "siteName": "탐라호",
+      "boat": "탐라호",
+      "port": "강원 삼척 임원항",
+      "phone": "010-4431-1050",
+      "date": "2027-02-28",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "대구",
+      "tide": "14물",
+      "status": "open",
+      "statusText": "탐라호 바로예약 어종 : 대구 / 지깅 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/1명",
+      "seatsLeft": 7,
+      "seatsTotal": 8,
+      "price": null,
+      "url": "https://tamra.sunsang24.com/ship/schedule_fleet/202702"
     },
     {
       "siteId": "jinpro",
