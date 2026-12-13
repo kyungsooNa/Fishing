@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-13T13:39:58.027Z",
+  "generatedAt": "2026-12-13T13:41:22.654Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
     "sky": 78,
     "eugeneho": 78,
     "mansu": 78,
-    "smgfishing": 22,
+    "smgfishing": 78,
     "lureschool": 78,
-    "specialdream": 22,
+    "specialdream": 78,
     "jstar": 71,
-    "stallone": 22,
+    "stallone": 78,
     "teamhanpro": 71,
-    "star": 22,
+    "star": 78,
     "blackpig": 78,
-    "stealth": 22,
+    "stealth": 78,
     "healing": 78,
     "daejinmcp": 57,
     "hanpro": 78,
@@ -113,7 +113,7 @@
     "yjong": 85,
     "yongsa": 78,
     "ysho": 71,
-    "sunghoon": 22,
+    "sunghoon": 78,
     "sunstarho": 22,
     "taeanfishing": 22,
     "taegeukho": 22,
@@ -254,8 +254,8 @@
     "ship": 22,
     "sinara": 78,
     "sinjinho": 78,
-    "skyho": 22,
-    "sseondeo": 22,
+    "skyho": 78,
+    "sseondeo": 78,
     "myway": 58,
     "monster": 71,
     "ssfish": 71,
@@ -14473,8 +14473,8 @@
       "species": "방어",
       "tide": "9물",
       "status": "open",
-      "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리8명예약/9명",
-      "seatsLeft": 8,
+      "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/12명",
+      "seatsLeft": 5,
       "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
@@ -18498,8 +18498,8 @@
       "species": "문어",
       "tide": "10물",
       "status": "open",
-      "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/1명",
-      "seatsLeft": 9,
+      "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/5명",
+      "seatsLeft": 5,
       "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202701"
@@ -19904,7 +19904,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22443,7 +22443,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25065,7 +25065,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27664,7 +27664,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38692,7 +38692,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41170,7 +41170,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43669,7 +43669,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46042,7 +46042,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48582,7 +48582,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -53598,7 +53598,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55992,7 +55992,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58323,7 +58323,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60654,7 +60654,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -62711,7 +62711,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -64789,7 +64789,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -69129,7 +69129,7 @@
       "status": "open",
       "statusText": "스페셜드림 2호 바로예약 어종 : 방어 / 지깅 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 20,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -71900,7 +71900,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -73243,7 +73243,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -74607,7 +74607,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -75930,7 +75930,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -77274,7 +77274,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -78639,7 +78639,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -79962,7 +79962,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -81283,9 +81283,9 @@
       "species": "문어",
       "tide": "9물",
       "status": "open",
-      "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
-      "seatsLeft": 10,
-      "seatsTotal": null,
+      "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/1명",
+      "seatsLeft": 9,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -82587,7 +82587,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -83868,7 +83868,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -85149,7 +85149,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -86956,7 +86956,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -88867,7 +88867,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -90798,7 +90798,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -92646,7 +92646,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -94451,7 +94451,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -96298,7 +96298,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -98020,7 +98020,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -99993,7 +99993,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -101205,9 +101205,9 @@
       "hours": 13,
       "species": "참돔",
       "tide": "6물",
-      "status": "few",
-      "statusText": "스페셜드림 6호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/16명",
-      "seatsLeft": 2,
+      "status": "closed",
+      "statusText": "스페셜드림 6호 대기하기 어종 : 참돔 / 타이라바 운항시간 : 05:00 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 18명 예약/18명",
+      "seatsLeft": 0,
       "seatsTotal": 18,
       "price": null,
       "url": "https://specialdream.sunsang24.com/ship/schedule_fleet/202702"
@@ -102027,7 +102027,7 @@
       "status": "open",
       "statusText": "성훈호 바로예약 어종 : 문어 / 선상,어초,침선 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://sunghoon.sunsang24.com/ship/schedule_fleet/202702"
     },
