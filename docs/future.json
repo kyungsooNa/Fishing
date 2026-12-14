@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:40:04.592Z",
+  "generatedAt": "2026-12-14T04:41:25.327Z",
   "horizonDays": 90,
   "cursors": {
     "7": 78,
@@ -184,13 +184,13 @@
     "genieyonghan": 22,
     "giant": 22,
     "goaraho": 22,
-    "gonghyeonjin": 78,
-    "gosu": 78,
-    "gsseven": 78,
-    "gudiho": 78,
-    "gukbo": 22,
-    "gull": 78,
-    "gundam": 78,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
+    "gudiho": 22,
+    "gukbo": 77,
+    "gull": 22,
+    "gundam": 22,
     "gunsannaksi": 78,
     "gyeongjuho": 78,
     "haemaho": 78,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 77
   },
   "trips": [
     {
@@ -3864,8 +3864,8 @@
       "species": "광어·우럭·열기",
       "tide": "5물",
       "status": "open",
-      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/8명",
-      "seatsLeft": 12,
+      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/5명",
+      "seatsLeft": 15,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gull.sunsang24.com/ship/schedule_fleet/202701"
@@ -6360,8 +6360,8 @@
       "species": "광어·우럭·열기",
       "tide": "6물",
       "status": "open",
-      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
-      "seatsLeft": 14,
+      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/9명",
+      "seatsLeft": 11,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gull.sunsang24.com/ship/schedule_fleet/202701"
@@ -14280,8 +14280,8 @@
       "species": "광어·우럭·열기",
       "tide": "9물",
       "status": "open",
-      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/9명",
-      "seatsLeft": 11,
+      "statusText": "홈런호 바로예약 어종 : 광어,우럭,열기,노래미 / 갯바위,똥침,루어,생미끼,선상,어초,지깅 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/8명",
+      "seatsLeft": 12,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gull.sunsang24.com/ship/schedule_fleet/202701"
@@ -27849,8 +27849,8 @@
       "species": "광어·우럭·열기",
       "tide": "조금",
       "status": "open",
-      "statusText": "뉴세븐호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,어초,침선 운항시간 : 04:30 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
+      "statusText": "뉴세븐호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,어초,침선 운항시간 : 04:30 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gsseven.sunsang24.com/ship/schedule_fleet/202701"
@@ -31538,8 +31538,8 @@
       "species": "열기",
       "tide": "1물",
       "status": "open",
-      "statusText": "금성호 바로예약 어종 : 황열기 / 선상,어초 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리4명예약/5명",
-      "seatsLeft": 4,
+      "statusText": "금성호 바로예약 어종 : 황열기 / 선상,어초 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/3명",
+      "seatsLeft": 6,
       "seatsTotal": 9,
       "price": null,
       "url": "https://goldatsr.sunsang24.com/ship/schedule_fleet/202701"
@@ -50114,9 +50114,9 @@
       "hours": 7,
       "species": "가자미",
       "tide": "8물",
-      "status": "open",
-      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리4명예약/17명",
-      "seatsLeft": 4,
+      "status": "few",
+      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/19명",
+      "seatsLeft": 2,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
@@ -69719,7 +69719,7 @@
       "status": "open",
       "statusText": "금성호 바로예약 어종 : 황열기 / 선상,어초 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": null,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://goldatsr.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -100342,9 +100342,9 @@
       "hours": 8,
       "species": "대구",
       "tide": "6물",
-      "status": "open",
-      "statusText": "금성호 바로예약 어종 : 대구 / 선상,지깅 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/3명",
-      "seatsLeft": 7,
+      "status": "closed",
+      "statusText": "금성호 대기하기 어종 : 대구 / 선상,지깅 운항시간 : 06:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 10명 예약/10명",
+      "seatsLeft": 0,
       "seatsTotal": 10,
       "price": null,
       "url": "https://goldatsr.sunsang24.com/ship/schedule_fleet/202702"
