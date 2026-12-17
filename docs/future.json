@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:52:07.967Z",
+  "generatedAt": "2026-12-17T06:06:04.383Z",
   "horizonDays": 90,
   "cursors": {
     "7": 74,
@@ -127,14 +127,14 @@
     "venice": 22,
     "veteranfishing": 22,
     "viking": 22,
-    "vtrfishing": 75,
-    "wangnuni": 75,
-    "welcome": 75,
-    "yejiqueen": 22,
-    "yeongjae": 75,
-    "yong": 75,
-    "yongma": 75,
-    "ysoceanstar": 75,
+    "vtrfishing": 22,
+    "wangnuni": 22,
+    "welcome": 22,
+    "yejiqueen": 74,
+    "yeongjae": 22,
+    "yong": 22,
+    "yongma": 22,
+    "ysoceanstar": 22,
     "yurimho": 75,
     "eungabi": 74,
     "ocpro": 74,
@@ -2210,7 +2210,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,대구 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7946,10 +7946,10 @@
       "hours": 7,
       "species": "대구",
       "tide": "10물",
-      "status": "open",
-      "statusText": "영재호 바로예약 어종 : 대구 / 타이라바 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
-      "seatsLeft": 10,
-      "seatsTotal": 11,
+      "status": "closed",
+      "statusText": "영재호 대기하기 어종 : 대구 / 타이라바 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 10명 예약/10명",
+      "seatsLeft": 0,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10739,7 +10739,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,대구 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13446,7 +13446,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,대구 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16236,7 +16236,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,대구 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19066,7 +19066,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,대구 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25352,7 +25352,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28204,7 +28204,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31016,7 +31016,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33641,7 +33641,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36266,7 +36266,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38828,7 +38828,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41536,7 +41536,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 / 생미끼 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44328,7 +44328,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46951,7 +46951,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49450,7 +49450,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51949,7 +51949,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54448,7 +54448,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56715,7 +56715,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -59023,7 +59023,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -60317,8 +60317,8 @@
       "species": "참돔",
       "tide": "조금",
       "status": "open",
-      "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:30 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/12명",
-      "seatsLeft": 6,
+      "statusText": "오션스타3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:30 ~ 18:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/13명",
+      "seatsLeft": 5,
       "seatsTotal": 18,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
@@ -61474,7 +61474,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61493,8 +61493,8 @@
       "species": "주꾸미",
       "tide": "조금",
       "status": "open",
-      "statusText": "오션스타2호 바로예약 어종 : 주꾸미 / 루어 운항시간 : 06:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
-      "seatsLeft": 14,
+      "statusText": "오션스타2호 바로예약 어종 : 주꾸미 / 루어 운항시간 : 06:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/7명",
+      "seatsLeft": 13,
       "seatsTotal": 20,
       "price": null,
       "url": "https://ysoceanstar.sunsang24.com/ship/schedule_fleet/202701"
@@ -63846,7 +63846,7 @@
       "status": "open",
       "statusText": "영재호 바로예약 어종으로 출조합니다.♧ 선입금자분께서는 예약 후 선장에게 전화(010-9855-2676), 문자 또는 메모란칸에 출조어종을 남겨주세요. ♧ 예약 後 3시간이내 선비 미 입금시 예약이 자동취소됩니다. ♧ 출조 최소인원 3인 이상입니다. 어종 : 우럭,황열기 운항시간 : 06:30 ~ 13:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://yeongjae.sunsang24.com/ship/schedule_fleet/202701"
     },
