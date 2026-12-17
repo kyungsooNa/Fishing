@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:19:00.857Z",
+  "generatedAt": "2026-12-17T19:39:58.538Z",
   "horizonDays": 90,
   "cursors": {
     "7": 73,
@@ -180,13 +180,13 @@
     "fishhunter": 22,
     "gagaho": 22,
     "galchiho": 22,
-    "gdcompany": 74,
-    "genieyonghan": 74,
-    "giant": 74,
-    "goaraho": 74,
-    "gonghyeonjin": 74,
-    "gosu": 74,
-    "gsseven": 74,
+    "gdcompany": 22,
+    "genieyonghan": 22,
+    "giant": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
     "gudiho": 22,
     "gukbo": 22,
     "gull": 74,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 73
   },
   "trips": [
     {
@@ -40424,8 +40424,8 @@
       "species": "가자미",
       "tide": "7물",
       "status": "open",
-      "statusText": "지니호 바로예약 어종 : 어구가자미 / 생미끼,선상 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/2명",
-      "seatsLeft": 15,
+      "statusText": "지니호 바로예약 어종 : 어구가자미 / 생미끼,선상 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/1명",
+      "seatsLeft": 16,
       "seatsTotal": 17,
       "price": null,
       "url": "https://genieyonghan.sunsang24.com/ship/schedule_fleet/202701"
