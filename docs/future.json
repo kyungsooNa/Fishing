@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:12:15.343Z",
+  "generatedAt": "2026-12-17T06:13:39.445Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -166,13 +166,13 @@
     "cjh": 74,
     "d": 74,
     "daebak": 59,
-    "daejinvictory": 22,
-    "daon": 22,
-    "dasol": 22,
-    "dragonfishing": 22,
+    "daejinvictory": 74,
+    "daon": 74,
+    "dasol": 74,
+    "dragonfishing": 74,
     "dream": 77,
-    "eagles": 22,
-    "ebada": 22,
+    "eagles": 74,
+    "ebada": 74,
     "emerald": 22,
     "enjoy": 22,
     "eunhasuho": 22,
@@ -1979,7 +1979,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -2543,10 +2543,10 @@
       "hours": 7,
       "species": "가자미",
       "tide": "8물",
-      "status": "open",
-      "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/9명",
-      "seatsLeft": 11,
-      "seatsTotal": 20,
+      "status": "closed",
+      "statusText": "승리호 대기하기 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 21명 예약/21명",
+      "seatsLeft": 0,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4807,7 +4807,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7739,7 +7739,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10508,7 +10508,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11096,7 +11096,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13215,7 +13215,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13803,7 +13803,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16005,7 +16005,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16506,9 +16506,9 @@
       "hours": 7,
       "species": "가자미",
       "tide": "13물",
-      "status": "open",
-      "statusText": "안슨장호 바로예약 어종 : 어구가자미 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리3명예약/16명",
-      "seatsLeft": 3,
+      "status": "few",
+      "statusText": "안슨장호 바로예약 어종 : 어구가자미 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/17명",
+      "seatsLeft": 2,
       "seatsTotal": 19,
       "price": null,
       "url": "https://eagles.sunsang24.com/ship/schedule_fleet/202701"
@@ -18835,7 +18835,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19423,7 +19423,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21979,7 +21979,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25100,7 +25100,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25706,9 +25706,9 @@
       "hours": 7,
       "species": "가자미",
       "tide": "1물",
-      "status": "closed",
-      "statusText": "승리호 대기하기 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명 예약/20명",
-      "seatsLeft": 0,
+      "status": "open",
+      "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리3명예약/17명",
+      "seatsLeft": 3,
       "seatsTotal": 20,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
@@ -27952,7 +27952,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30764,7 +30764,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31352,7 +31352,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33410,7 +33410,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33998,7 +33998,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36035,7 +36035,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36644,7 +36644,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38597,7 +38597,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39185,7 +39185,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41305,7 +41305,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44138,7 +44138,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46781,7 +46781,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49259,7 +49259,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51758,7 +51758,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54257,7 +54257,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54866,7 +54866,7 @@
       "status": "open",
       "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": 21,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56524,7 +56524,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -58832,7 +58832,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -61283,7 +61283,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -63655,7 +63655,7 @@
       "status": "open",
       "statusText": "이바다호 바로예약 어종 : 광어,우럭,열기 / 다운샷,똥침,루어,생미끼,선상,어초,침선 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
       "seatsLeft": 21,
-      "seatsTotal": 21,
+      "seatsTotal": null,
       "price": null,
       "url": "https://ebada.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -99459,8 +99459,8 @@
       "species": "가자미",
       "tide": "7물",
       "status": "open",
-      "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
+      "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
       "seatsTotal": 20,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202702"
@@ -111463,8 +111463,8 @@
       "species": "대구",
       "tide": "14물",
       "status": "open",
-      "statusText": "블랙이글스호 바로예약 어종 : 대구 / 타이라바 운항시간 : 06:30 ~ 12:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/2명",
-      "seatsLeft": 11,
+      "statusText": "블랙이글스호 바로예약 어종 : 대구 / 타이라바 운항시간 : 06:30 ~ 12:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/4명",
+      "seatsLeft": 9,
       "seatsTotal": 13,
       "price": null,
       "url": "https://eagles.sunsang24.com/ship/schedule_fleet/202702"
@@ -111694,8 +111694,8 @@
       "species": "가자미",
       "tide": "14물",
       "status": "open",
-      "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
-      "seatsLeft": 18,
+      "statusText": "승리호 바로예약 어종 어구가자미 시즌!대진항 승리호에서 쿨러 가득 채워가세요. 어종 : 어구가자미 / 선상 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/4명",
+      "seatsLeft": 16,
       "seatsTotal": 20,
       "price": null,
       "url": "https://daejinvictory.sunsang24.com/ship/schedule_fleet/202702"
