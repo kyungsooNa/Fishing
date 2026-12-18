@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:02:58.580Z",
+  "generatedAt": "2026-12-18T06:51:55.443Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -179,13 +179,13 @@
     "fishbank": 63,
     "fishhunter": 73,
     "gagaho": 73,
-    "galchiho": 22,
-    "gdcompany": 22,
-    "genieyonghan": 22,
-    "giant": 22,
-    "goaraho": 22,
-    "gonghyeonjin": 22,
-    "gosu": 22,
+    "galchiho": 73,
+    "gdcompany": 73,
+    "genieyonghan": 73,
+    "giant": 73,
+    "goaraho": 73,
+    "gonghyeonjin": 73,
+    "gosu": 73,
     "gsseven": 22,
     "gudiho": 73,
     "gukbo": 73,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 73
+    "goldatsr": 22
   },
   "trips": [
     {
@@ -2583,9 +2583,9 @@
       "hours": 7,
       "species": "가자미",
       "tide": "9물",
-      "status": "open",
-      "statusText": "미르호 바로예약 어종 : 어구가자미 / 생미끼 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리3명예약/18명",
-      "seatsLeft": 3,
+      "status": "few",
+      "statusText": "미르호 바로예약 어종 : 어구가자미 / 생미끼 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/19명",
+      "seatsLeft": 2,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
