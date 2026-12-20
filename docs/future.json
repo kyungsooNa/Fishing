@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:30:39.113Z",
+  "generatedAt": "2026-12-20T21:32:04.904Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -156,14 +156,14 @@
     "badalove": 70,
     "baekya": 70,
     "bigboss24": 70,
-    "bluefc": 22,
-    "boas": 71,
-    "boss": 71,
-    "busung": 71,
-    "chambada": 71,
-    "cherryfish": 71,
-    "chf": 71,
-    "cjh": 71,
+    "bluefc": 70,
+    "boas": 22,
+    "boss": 22,
+    "busung": 22,
+    "chambada": 22,
+    "cherryfish": 22,
+    "chf": 22,
+    "cjh": 22,
     "d": 71,
     "daebak": 59,
     "daejinvictory": 71,
@@ -1854,7 +1854,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4875,7 +4875,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7915,7 +7915,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11227,7 +11227,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11813,8 +11813,8 @@
       "species": "주꾸미",
       "tide": "조금",
       "status": "open",
-      "statusText": "대꾸리호 바로예약 어종 : 주꾸미 운항시간 : 06:30 ~ 15:30 입금완료 아직입금전 취소대기 취소완료 자리생기면연락주세요 출조대기 남은자리8명예약/12명",
-      "seatsLeft": 8,
+      "statusText": "대꾸리호 바로예약 어종 : 주꾸미 운항시간 : 06:30 ~ 15:30 입금완료 아직입금전 취소대기 취소완료 자리생기면연락주세요 출조대기 남은자리5명예약/15명",
+      "seatsLeft": 5,
       "seatsTotal": 20,
       "price": null,
       "url": "https://chf.sunsang24.com/ship/schedule_fleet/202701"
@@ -14578,7 +14578,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17660,7 +17660,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20703,7 +20703,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23642,7 +23642,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26519,7 +26519,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29312,7 +29312,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32271,7 +32271,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35272,7 +35272,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38146,7 +38146,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40918,7 +40918,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43648,7 +43648,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46378,7 +46378,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48876,7 +48876,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51373,7 +51373,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54013,7 +54013,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -56574,7 +56574,7 @@
       "status": "open",
       "statusText": "테슬란호 바로예약 어종 : 광어,우럭 / 루어,생미끼 외수질 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://bluefc.sunsang24.com/ship/schedule_fleet/202701"
     },
