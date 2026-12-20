@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:07:44.771Z",
+  "generatedAt": "2026-12-20T04:44:49.433Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -182,13 +182,13 @@
     "galchiho": 22,
     "gdcompany": 22,
     "genieyonghan": 22,
-    "giant": 71,
-    "goaraho": 71,
-    "gonghyeonjin": 71,
-    "gosu": 71,
-    "gsseven": 71,
-    "gudiho": 22,
-    "gukbo": 22,
+    "giant": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
+    "gudiho": 71,
+    "gukbo": 71,
     "gull": 71,
     "gundam": 71,
     "gunsannaksi": 71,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 71
   },
   "trips": [
     {
@@ -22359,8 +22359,8 @@
       "species": "광어·우럭·열기",
       "tide": "2물",
       "status": "open",
-      "statusText": "뉴세븐호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,어초,침선 운항시간 : 04:30 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
-      "seatsLeft": 18,
+      "statusText": "뉴세븐호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,어초,침선 운항시간 : 04:30 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
+      "seatsLeft": 20,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gsseven.sunsang24.com/ship/schedule_fleet/202701"
