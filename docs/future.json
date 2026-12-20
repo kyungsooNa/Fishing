@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:00:26.788Z",
+  "generatedAt": "2026-12-20T18:02:05.182Z",
   "horizonDays": 90,
   "cursors": {
     "7": 71,
@@ -196,14 +196,14 @@
     "haemaho": 22,
     "hanareum": 22,
     "hanbada": 70,
-    "harmony": 71,
-    "healingho": 71,
-    "heeyoung": 71,
-    "hunterfishing": 71,
-    "jangbogo": 22,
-    "jangbogofishing": 71,
-    "janggofish": 71,
-    "jeilfishing": 22,
+    "harmony": 22,
+    "healingho": 22,
+    "heeyoung": 22,
+    "hunterfishing": 22,
+    "jangbogo": 70,
+    "jangbogofishing": 22,
+    "janggofish": 22,
+    "jeilfishing": 70,
     "jejutv": 22,
     "jh": 22,
     "jinpro": 22,
@@ -3219,7 +3219,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6240,7 +6240,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9259,7 +9259,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12634,7 +12634,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15985,7 +15985,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19046,7 +19046,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22026,7 +22026,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24902,7 +24902,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27758,7 +27758,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30509,7 +30509,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33447,7 +33447,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36469,7 +36469,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39322,7 +39322,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42031,7 +42031,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44740,7 +44740,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47470,7 +47470,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49926,7 +49926,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52444,7 +52444,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55105,7 +55105,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57666,7 +57666,7 @@
       "status": "open",
       "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
       "seatsLeft": 10,
-      "seatsTotal": 11,
+      "seatsTotal": 10,
       "price": null,
       "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202701"
     },
