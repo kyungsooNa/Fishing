@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:05:11.087Z",
+  "generatedAt": "2026-12-20T18:06:40.078Z",
   "horizonDays": 90,
   "cursors": {
     "7": 71,
@@ -220,13 +220,13 @@
     "lukina": 70,
     "luna": 70,
     "macgyver": 70,
-    "madoross": 22,
-    "manmul": 22,
-    "marineho": 22,
+    "madoross": 70,
+    "manmul": 70,
+    "marineho": 70,
     "mfish": 22,
-    "miracle": 22,
-    "muldori": 22,
-    "nara": 71,
+    "miracle": 70,
+    "muldori": 70,
+    "nara": 22,
     "newhanlyo": 22,
     "newsky": 22,
     "newtaejinho": 22,
@@ -58505,7 +58505,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -59932,7 +59932,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -61380,7 +61380,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -62808,7 +62808,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -64236,7 +64236,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -65685,7 +65685,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -67092,7 +67092,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -68499,7 +68499,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -69906,7 +69906,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -71271,7 +71271,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -72636,7 +72636,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -74505,7 +74505,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -76458,7 +76458,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -78493,7 +78493,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -80488,7 +80488,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -82439,7 +82439,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -84368,7 +84368,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -86173,7 +86173,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -88229,9 +88229,9 @@
       "species": "광어·우럭",
       "tide": "4물",
       "status": "open",
-      "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
-      "seatsLeft": 19,
-      "seatsTotal": null,
+      "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/1명",
+      "seatsLeft": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -90368,7 +90368,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -92548,7 +92548,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -94606,7 +94606,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -96538,7 +96538,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -98533,7 +98533,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -100486,7 +100486,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -101892,7 +101892,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -103441,7 +103441,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -104993,7 +104993,7 @@
       "status": "open",
       "statusText": "진주만호 바로예약 어종 : 광어,우럭 / 생미끼 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
       "seatsLeft": 19,
-      "seatsTotal": null,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
