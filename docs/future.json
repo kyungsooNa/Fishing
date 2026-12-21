@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:32:26.384Z",
+  "generatedAt": "2026-12-21T00:33:50.489Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -180,13 +180,13 @@
     "fishhunter": 22,
     "gagaho": 22,
     "galchiho": 22,
-    "gdcompany": 70,
-    "genieyonghan": 70,
-    "giant": 70,
-    "goaraho": 70,
-    "gonghyeonjin": 70,
-    "gosu": 70,
-    "gsseven": 70,
+    "gdcompany": 22,
+    "genieyonghan": 22,
+    "giant": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
     "gudiho": 22,
     "gukbo": 22,
     "gull": 70,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 70
   },
   "trips": [
     {
