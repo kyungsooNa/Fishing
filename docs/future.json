@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:22:58.221Z",
+  "generatedAt": "2026-12-21T15:24:21.862Z",
   "horizonDays": 90,
   "cursors": {
     "7": 70,
@@ -179,13 +179,13 @@
     "fishbank": 63,
     "fishhunter": 69,
     "gagaho": 69,
-    "galchiho": 22,
-    "gdcompany": 22,
-    "genieyonghan": 22,
-    "giant": 22,
-    "goaraho": 22,
-    "gonghyeonjin": 22,
-    "gosu": 22,
+    "galchiho": 69,
+    "gdcompany": 69,
+    "genieyonghan": 69,
+    "giant": 69,
+    "goaraho": 69,
+    "gonghyeonjin": 69,
+    "gosu": 69,
     "gsseven": 22,
     "gudiho": 70,
     "gukbo": 70,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 70
+    "goldatsr": 22
   },
   "trips": [
     {
@@ -10570,8 +10570,8 @@
       "species": "가자미",
       "tide": "무시",
       "status": "open",
-      "statusText": "지디3호 바로예약 어종 : 어구가자미 / 선상 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명예약/8명",
-      "seatsLeft": 20,
+      "statusText": "지디3호 바로예약 어종 : 어구가자미 / 선상 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/9명",
+      "seatsLeft": 19,
       "seatsTotal": 28,
       "price": null,
       "url": "https://gdcompany.sunsang24.com/ship/schedule_fleet/202701"
@@ -74675,8 +74675,8 @@
       "species": "가자미",
       "tide": "14물",
       "status": "open",
-      "statusText": "미르호 바로예약 어종 : 어구가자미 / 생미끼 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/2명",
-      "seatsLeft": 19,
+      "statusText": "미르호 바로예약 어종 : 어구가자미 / 생미끼 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명예약/4명",
+      "seatsLeft": 17,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202702"
@@ -88792,8 +88792,8 @@
       "species": "가자미",
       "tide": "6물",
       "status": "open",
-      "statusText": "지니호 바로예약 어종 : 어구가자미 / 생미끼,선상 운항시간 : 07:20 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/7명",
-      "seatsLeft": 10,
+      "statusText": "지니호 바로예약 어종 : 어구가자미 / 생미끼,선상 운항시간 : 07:20 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/6명",
+      "seatsLeft": 11,
       "seatsTotal": 17,
       "price": null,
       "url": "https://genieyonghan.sunsang24.com/ship/schedule_fleet/202702"
@@ -101696,8 +101696,8 @@
       "species": "가자미",
       "tide": "13물",
       "status": "open",
-      "statusText": "미르호 바로예약 어종 : 어구가자미 / 생미끼 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명예약/4명",
-      "seatsLeft": 17,
+      "statusText": "미르호 바로예약 어종 : 어구가자미 / 생미끼 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/2명",
+      "seatsLeft": 19,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202702"
@@ -101864,8 +101864,8 @@
       "species": "가자미",
       "tide": "13물",
       "status": "open",
-      "statusText": "지니호 바로예약 어종 : 어구가자미 / 생미끼,선상 운항시간 : 07:20 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/6명",
-      "seatsLeft": 11,
+      "statusText": "지니호 바로예약 어종 : 어구가자미 / 생미끼,선상 운항시간 : 07:20 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/7명",
+      "seatsLeft": 10,
       "seatsTotal": 17,
       "price": null,
       "url": "https://genieyonghan.sunsang24.com/ship/schedule_fleet/202702"
