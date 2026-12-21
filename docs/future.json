@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:41:04.002Z",
+  "generatedAt": "2026-12-21T00:42:27.790Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -226,14 +226,14 @@
     "mfish": 22,
     "miracle": 22,
     "muldori": 22,
-    "nara": 22,
-    "newhanlyo": 70,
+    "nara": 70,
+    "newhanlyo": 22,
     "newsky": 22,
-    "newtaejinho": 70,
-    "ninedragon": 70,
-    "np": 70,
+    "newtaejinho": 22,
+    "ninedragon": 22,
+    "np": 22,
     "nurifish": 22,
-    "orion": 70,
+    "orion": 22,
     "pacific": 70,
     "parkpro": 70,
     "pigho": 22,
@@ -3093,7 +3093,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -3114,7 +3114,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6135,7 +6135,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6156,7 +6156,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9175,7 +9175,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9196,7 +9196,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12571,7 +12571,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12592,7 +12592,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15943,7 +15943,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15964,7 +15964,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19025,7 +19025,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19046,7 +19046,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22026,7 +22026,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22047,7 +22047,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24923,7 +24923,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24944,7 +24944,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27800,7 +27800,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27821,7 +27821,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30572,7 +30572,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30593,7 +30593,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33531,7 +33531,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33552,7 +33552,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36574,7 +36574,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36595,7 +36595,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39448,7 +39448,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39469,7 +39469,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42178,7 +42178,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42199,7 +42199,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44908,7 +44908,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44929,7 +44929,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47659,7 +47659,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47680,7 +47680,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -50136,7 +50136,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -50157,7 +50157,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52675,7 +52675,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52696,7 +52696,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55357,7 +55357,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -55378,7 +55378,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57939,7 +57939,7 @@
       "status": "open",
       "statusText": "오리온1호 바로예약 어종 : 한치,갈치 / 루어,생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -57960,7 +57960,7 @@
       "status": "open",
       "statusText": "오리온2호 바로예약 어종 : 갈치 / 생미끼,생미끼 외수질,선상 운항시간 : 13:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": null,
       "price": null,
       "url": "https://orion.sunsang24.com/ship/schedule_fleet/202701"
     },
