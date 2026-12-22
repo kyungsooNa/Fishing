@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T17:41:58.267Z",
+  "generatedAt": "2026-12-22T17:43:50.421Z",
   "horizonDays": 90,
   "cursors": {
-    "7": 22,
+    "7": 68,
     "sky": 22,
     "eugeneho": 78,
     "mansu": 78,
@@ -146,13 +146,13 @@
     "bj": 22,
     "dongmun": 22,
     "2018miracle": 22,
-    "ace": 22,
-    "alice": 69,
-    "aqua": 69,
-    "arakhaeng": 69,
+    "ace": 68,
+    "alice": 22,
+    "aqua": 22,
+    "arakhaeng": 22,
     "arirang": 22,
-    "art": 69,
-    "asiaho": 69,
+    "art": 22,
+    "asiaho": 22,
     "badalove": 69,
     "baekya": 69,
     "bigboss24": 69,
@@ -3344,7 +3344,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6845,7 +6845,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10384,7 +10384,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13592,7 +13592,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16719,7 +16719,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19742,7 +19742,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22724,7 +22724,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25580,7 +25580,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28644,7 +28644,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31792,7 +31792,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34771,7 +34771,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37606,7 +37606,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40420,7 +40420,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43255,7 +43255,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45837,7 +45837,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48502,7 +48502,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51310,7 +51310,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54018,7 +54018,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 갈치 운항시간 : 14:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 18,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
