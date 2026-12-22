@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:38:53.993Z",
+  "generatedAt": "2026-12-22T23:47:33.072Z",
   "horizonDays": 90,
   "cursors": {
     "7": 68,
@@ -122,14 +122,14 @@
     "thales": 68,
     "tpho": 68,
     "twin": 68,
-    "urbis": 22,
-    "vancouver": 22,
-    "venice": 22,
-    "veteranfishing": 22,
-    "viking": 22,
+    "urbis": 68,
+    "vancouver": 68,
+    "venice": 68,
+    "veteranfishing": 68,
+    "viking": 68,
     "vtrfishing": 22,
-    "wangnuni": 22,
-    "welcome": 22,
+    "wangnuni": 68,
+    "welcome": 68,
     "yejiqueen": 22,
     "yeongjae": 22,
     "yong": 22,
@@ -2735,7 +2735,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6257,7 +6257,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9731,8 +9731,8 @@
       "species": "갑오징어",
       "tide": "1물",
       "status": "open",
-      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/8명",
-      "seatsLeft": 10,
+      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리8명예약/10명",
+      "seatsLeft": 8,
       "seatsTotal": 18,
       "price": null,
       "url": "https://welcome.sunsang24.com/ship/schedule_fleet/202701"
@@ -9880,7 +9880,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12981,8 +12981,8 @@
       "species": "갑오징어",
       "tide": "2물",
       "status": "open",
-      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
-      "seatsLeft": 18,
+      "statusText": "왔어호 바로예약 어종 : 갑오징어 / 루어,선상 운항시간 : 06:30 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/2명",
+      "seatsLeft": 16,
       "seatsTotal": 18,
       "price": null,
       "url": "https://welcome.sunsang24.com/ship/schedule_fleet/202701"
@@ -13130,7 +13130,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16320,7 +16320,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19364,7 +19364,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22388,7 +22388,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25286,7 +25286,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28392,7 +28392,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31561,7 +31561,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34582,7 +34582,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -37459,7 +37459,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -40315,7 +40315,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43213,7 +43213,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45837,7 +45837,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -48544,7 +48544,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -51373,7 +51373,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54123,7 +54123,7 @@
       "status": "open",
       "statusText": "벤쿠버호 바로예약 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명",
       "seatsLeft": 9,
-      "seatsTotal": 9,
+      "seatsTotal": null,
       "price": null,
       "url": "https://vancouver.sunsang24.com/ship/schedule_fleet/202701"
     },
