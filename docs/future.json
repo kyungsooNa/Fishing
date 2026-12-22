@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:46:54.243Z",
+  "generatedAt": "2026-12-22T17:48:18.671Z",
   "horizonDays": 90,
   "cursors": {
     "7": 68,
@@ -169,13 +169,13 @@
     "daejinvictory": 68,
     "daon": 68,
     "dasol": 68,
-    "dragonfishing": 22,
+    "dragonfishing": 68,
     "dream": 77,
-    "eagles": 22,
-    "ebada": 22,
-    "emerald": 22,
-    "enjoy": 22,
-    "eunhasuho": 22,
+    "eagles": 68,
+    "ebada": 68,
+    "emerald": 68,
+    "enjoy": 68,
+    "eunhasuho": 68,
     "fishbank": 63,
     "fishhunter": 22,
     "gagaho": 22,
@@ -1641,8 +1641,8 @@
       "species": "대구",
       "tide": "14물",
       "status": "open",
-      "statusText": "블랙이글스호 바로예약 어종 : 대구 / 타이라바 운항시간 : 05:00 ~ 12:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리12명예약/1명",
-      "seatsLeft": 12,
+      "statusText": "블랙이글스호 바로예약 어종 : 대구 / 타이라바 운항시간 : 05:00 ~ 12:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/2명",
+      "seatsLeft": 11,
       "seatsTotal": 13,
       "price": null,
       "url": "https://eagles.sunsang24.com/ship/schedule_fleet/202701"
@@ -2210,7 +2210,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5690,7 +5690,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9208,7 +9208,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12437,7 +12437,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15585,7 +15585,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -18629,7 +18629,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21590,7 +21590,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24488,7 +24488,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27552,7 +27552,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30700,7 +30700,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33679,7 +33679,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36514,7 +36514,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39328,7 +39328,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42142,7 +42142,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43022,8 +43022,8 @@
       "species": "가자미",
       "tide": "12물",
       "status": "open",
-      "statusText": "청룡호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/3명",
-      "seatsLeft": 18,
+      "statusText": "청룡호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/5명",
+      "seatsLeft": 16,
       "seatsTotal": 21,
       "price": null,
       "url": "https://dragonfishing.sunsang24.com/ship/schedule_fleet/202701"
@@ -44745,7 +44745,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45604,8 +45604,8 @@
       "species": "가자미",
       "tide": "13물",
       "status": "open",
-      "statusText": "청룡호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/3명",
-      "seatsLeft": 18,
+      "statusText": "청룡호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/5명",
+      "seatsLeft": 16,
       "seatsTotal": 21,
       "price": null,
       "url": "https://dragonfishing.sunsang24.com/ship/schedule_fleet/202701"
@@ -47368,7 +47368,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -50155,7 +50155,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52863,7 +52863,7 @@
       "status": "open",
       "statusText": "에메랄드호 바로예약 어종 : 참돔,붉바리 / 타이라바 운항시간 : 06:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명",
       "seatsLeft": 14,
-      "seatsTotal": null,
+      "seatsTotal": 14,
       "price": null,
       "url": "https://emerald.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -73858,9 +73858,9 @@
       "hours": 6.5,
       "species": "가자미",
       "tide": "14물",
-      "status": "open",
-      "statusText": "블랙이글스3호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리3명예약/8명",
-      "seatsLeft": 3,
+      "status": "few",
+      "statusText": "블랙이글스3호 바로예약 어종 : 어구가자미 운항시간 : 07:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리2명예약/9명",
+      "seatsLeft": 2,
       "seatsTotal": 11,
       "price": null,
       "url": "https://eagles.sunsang24.com/ship/schedule_fleet/202702"
@@ -101046,9 +101046,9 @@
       "species": "대구",
       "tide": "13물",
       "status": "open",
-      "statusText": "블랙이글스호 바로예약 어종 : 대구 / 타이라바 운항시간 : 06:30 ~ 12:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명",
-      "seatsLeft": 13,
-      "seatsTotal": 21,
+      "statusText": "블랙이글스호 바로예약 어종 : 대구 / 타이라바 운항시간 : 06:30 ~ 12:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/3명",
+      "seatsLeft": 10,
+      "seatsTotal": 13,
       "price": null,
       "url": "https://eagles.sunsang24.com/ship/schedule_fleet/202702"
     },
