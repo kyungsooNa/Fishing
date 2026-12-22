@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:35:29.866Z",
+  "generatedAt": "2026-12-22T03:36:49.462Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -178,13 +178,13 @@
     "eunhasuho": 22,
     "fishbank": 63,
     "fishhunter": 22,
-    "gagaho": 69,
-    "galchiho": 69,
-    "gdcompany": 69,
-    "genieyonghan": 69,
-    "giant": 69,
-    "goaraho": 69,
-    "gonghyeonjin": 69,
+    "gagaho": 22,
+    "galchiho": 22,
+    "gdcompany": 22,
+    "genieyonghan": 22,
+    "giant": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
     "gosu": 69,
     "gsseven": 69,
     "gudiho": 22,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 69
   },
   "trips": [
     {
@@ -809,6 +809,26 @@
       "price": null,
       "url": "https://manaru.thefishing.kr/index.php?mid=bk&year=2027&month=1&day=13",
       "urlDated": true
+    },
+    {
+      "siteId": "gdcompany",
+      "siteName": "지디1호",
+      "boat": "지디2호",
+      "port": null,
+      "phone": "010-4780-6092",
+      "date": "2027-01-13",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "갑오징어",
+      "tide": "12물",
+      "status": "open",
+      "statusText": "지디2호 바로예약 어종 : 갑오징어 / 선상 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리24명예약/1명",
+      "seatsLeft": 24,
+      "seatsTotal": 25,
+      "price": null,
+      "url": "https://gdcompany.sunsang24.com/ship/schedule_fleet/202701"
     },
     {
       "siteId": "tamra",
@@ -1834,7 +1854,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4937,7 +4957,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -8312,7 +8332,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11746,7 +11766,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14933,7 +14953,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -18060,7 +18080,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21083,7 +21103,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24044,7 +24064,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26900,7 +26920,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29922,7 +29942,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32986,7 +33006,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35923,7 +35943,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38758,7 +38778,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41530,7 +41550,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44302,7 +44322,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46863,7 +46883,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49423,7 +49443,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52147,7 +52167,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -53110,9 +53130,9 @@
       "hours": 7,
       "species": "가자미",
       "tide": "조금",
-      "status": "few",
-      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리1명예약/20명",
-      "seatsLeft": 1,
+      "status": "closed",
+      "statusText": "돌핀3호 대기하기 어종 : 어구가자미 운항시간 : 07:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 21명 예약/21명",
+      "seatsLeft": 0,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
@@ -54792,7 +54812,7 @@
       "status": "open",
       "statusText": "자이언트호 바로예약 어종 : 광어,우럭,열기 / 똥침,어초,침선 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://giant.sunsang24.com/ship/schedule_fleet/202701"
     },
