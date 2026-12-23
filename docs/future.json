@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:16:11.915Z",
+  "generatedAt": "2026-12-23T09:17:41.239Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -223,13 +223,13 @@
     "madoross": 22,
     "manmul": 22,
     "marineho": 22,
-    "mfish": 22,
-    "miracle": 68,
-    "muldori": 68,
-    "nara": 22,
-    "newhanlyo": 68,
+    "mfish": 68,
+    "miracle": 22,
+    "muldori": 22,
+    "nara": 68,
+    "newhanlyo": 22,
     "newsky": 22,
-    "newtaejinho": 68,
+    "newtaejinho": 22,
     "ninedragon": 68,
     "np": 68,
     "nurifish": 22,
@@ -3260,7 +3260,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6824,7 +6824,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10426,7 +10426,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12897,8 +12897,8 @@
       "species": "주꾸미",
       "tide": "2물",
       "status": "open",
-      "statusText": "뉴한려피싱호 바로예약 어종: 쭈꾸미 종일반 / 5만원 2.집결시간: 06시30분까지 배앞으로 집결 »자리선정: 모두 집결후 자리뽑기 진행 3.승선지: 전남 여수시 신월동112-41번지(소경도 대합실) 4.준비물: 신분증,장비, 봉돌 4호~10호 소형에기 에자 얼린 생수2L, 쿨러 #갑오징어도 공략가능 가지채비 준비 » 로드 및 릴 대여가능 » 채비는 제공하지 않습니다.5.선사 서비스: 한강라면,커피,음료,컵라면 지퍼백, »멀미약은 제공되지 않습니다.6.예약완료: 예약→입금→예약확정 7.입금예시: 홍길동(9/09) / 괄호안 출조날짜 꼭!! 기재요청 어종 : 주꾸미 운항시간 : 06:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/8명",
-      "seatsLeft": 13,
+      "statusText": "뉴한려피싱호 바로예약 어종: 쭈꾸미 종일반 / 5만원 2.집결시간: 06시30분까지 배앞으로 집결 »자리선정: 모두 집결후 자리뽑기 진행 3.승선지: 전남 여수시 신월동112-41번지(소경도 대합실) 4.준비물: 신분증,장비, 봉돌 4호~10호 소형에기 에자 얼린 생수2L, 쿨러 #갑오징어도 공략가능 가지채비 준비 » 로드 및 릴 대여가능 » 채비는 제공하지 않습니다.5.선사 서비스: 한강라면,커피,음료,컵라면 지퍼백, »멀미약은 제공되지 않습니다.6.예약완료: 예약→입금→예약확정 7.입금예시: 홍길동(9/09) / 괄호안 출조날짜 꼭!! 기재요청 어종 : 주꾸미 운항시간 : 06:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/11명",
+      "seatsLeft": 10,
       "seatsTotal": 21,
       "price": null,
       "url": "https://newhanlyo.sunsang24.com/ship/schedule_fleet/202701"
@@ -13697,7 +13697,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16908,7 +16908,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19994,7 +19994,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23018,7 +23018,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25916,7 +25916,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29043,7 +29043,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32233,7 +32233,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35275,7 +35275,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38173,7 +38173,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41029,7 +41029,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -43906,7 +43906,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -46551,7 +46551,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -49279,7 +49279,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -52129,7 +52129,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": null,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54900,7 +54900,7 @@
       "status": "open",
       "statusText": "뉴태진호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 16,
+      "seatsTotal": 17,
       "price": null,
       "url": "https://newtaejinho.sunsang24.com/ship/schedule_fleet/202701"
     },
