@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:56:02.290Z",
+  "generatedAt": "2026-12-24T07:56:44.309Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -182,13 +182,13 @@
     "galchiho": 22,
     "gdcompany": 22,
     "genieyonghan": 22,
-    "giant": 67,
-    "goaraho": 67,
-    "gonghyeonjin": 67,
-    "gosu": 67,
-    "gsseven": 67,
-    "gudiho": 22,
-    "gukbo": 22,
+    "giant": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
+    "gudiho": 67,
+    "gukbo": 67,
     "gull": 67,
     "gundam": 67,
     "gunsannaksi": 67,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 67
   },
   "trips": [
     {
@@ -3382,8 +3382,8 @@
       "species": "가자미",
       "tide": "조금",
       "status": "open",
-      "statusText": "돌핀호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/6명",
-      "seatsLeft": 15,
+      "statusText": "돌핀호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/10명",
+      "seatsLeft": 11,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
@@ -10423,8 +10423,8 @@
       "species": "가자미",
       "tide": "2물",
       "status": "open",
-      "statusText": "돌핀호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/6명",
-      "seatsLeft": 15,
+      "statusText": "돌핀호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/7명",
+      "seatsLeft": 14,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
@@ -32505,8 +32505,8 @@
       "species": "가자미",
       "tide": "9물",
       "status": "open",
-      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/10명",
-      "seatsLeft": 11,
+      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명예약/11명",
+      "seatsLeft": 10,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
@@ -52697,8 +52697,8 @@
       "species": "가자미",
       "tide": "1물",
       "status": "open",
-      "statusText": "돌핀호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
-      "seatsLeft": 21,
+      "statusText": "돌핀호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명예약/1명",
+      "seatsLeft": 20,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202701"
