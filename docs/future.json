@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T01:01:21.264Z",
+  "generatedAt": "2026-12-25T01:02:50.830Z",
   "horizonDays": 90,
   "cursors": {
-    "7": 66,
+    "7": 22,
     "sky": 66,
     "eugeneho": 78,
     "mansu": 78,
@@ -142,12 +142,12 @@
     "goldenbaek": 66,
     "blueocean2": 69,
     "daehan": 66,
-    "nature": 22,
-    "bj": 22,
+    "nature": 66,
+    "bj": 66,
     "dongmun": 22,
-    "2018miracle": 22,
-    "ace": 66,
-    "alice": 22,
+    "2018miracle": 66,
+    "ace": 22,
+    "alice": 66,
     "aqua": 22,
     "arakhaeng": 22,
     "arirang": 22,
@@ -51319,7 +51319,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -52830,7 +52830,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -54341,7 +54341,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -55811,7 +55811,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -57302,7 +57302,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -58812,9 +58812,9 @@
       "species": "우럭",
       "tide": "6물",
       "status": "open",
-      "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -60284,7 +60284,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -61754,7 +61754,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -63182,7 +63182,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -64589,7 +64589,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -65996,7 +65996,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -67950,7 +67950,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -69987,7 +69987,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -72085,7 +72085,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -74101,7 +74101,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -76154,7 +76154,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -78167,7 +78167,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -80035,7 +80035,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -82134,7 +82134,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -84354,7 +84354,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -86637,7 +86637,7 @@
       "status": "closed",
       "statusText": "자연피싱호 대기하기 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 20명",
       "seatsLeft": 0,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -88737,7 +88737,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -90711,7 +90711,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -92748,7 +92748,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -94763,7 +94763,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -96252,7 +96252,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -97925,7 +97925,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -99581,7 +99581,7 @@
       "status": "open",
       "statusText": "자연피싱호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:30 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202702"
     },
