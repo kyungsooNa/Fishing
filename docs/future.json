@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:30:49.165Z",
+  "generatedAt": "2026-12-25T23:51:47.218Z",
   "horizonDays": 90,
   "cursors": {
     "7": 65,
@@ -218,14 +218,14 @@
     "ktg": 65,
     "lucy": 22,
     "lukina": 65,
-    "luna": 22,
-    "macgyver": 22,
-    "madoross": 22,
-    "manmul": 22,
-    "marineho": 22,
-    "mfish": 22,
-    "miracle": 22,
-    "muldori": 22,
+    "luna": 65,
+    "macgyver": 65,
+    "madoross": 65,
+    "manmul": 65,
+    "marineho": 65,
+    "mfish": 65,
+    "miracle": 65,
+    "muldori": 65,
     "nara": 66,
     "newhanlyo": 22,
     "newsky": 22,
@@ -3680,7 +3680,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7059,7 +7059,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10334,7 +10334,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13547,7 +13547,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16655,7 +16655,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19950,7 +19950,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23329,7 +23329,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26559,7 +26559,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29625,7 +29625,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32670,7 +32670,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35736,7 +35736,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38570,7 +38570,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -41487,7 +41487,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -44526,7 +44526,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -47465,7 +47465,7 @@
       "status": "open",
       "statusText": "유림호 바로예약 어종 : 오징어 / 루어 운항시간 : 16:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://madoross.sunsang24.com/ship/schedule_fleet/202701"
     },
