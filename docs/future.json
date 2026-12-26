@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:39:17.392Z",
+  "generatedAt": "2026-12-26T06:15:17.741Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -146,14 +146,14 @@
     "bj": 65,
     "dongmun": 22,
     "2018miracle": 65,
-    "ace": 65,
-    "alice": 22,
-    "aqua": 22,
-    "arakhaeng": 22,
+    "ace": 22,
+    "alice": 65,
+    "aqua": 65,
+    "arakhaeng": 65,
     "arirang": 22,
-    "art": 22,
-    "asiaho": 22,
-    "badalove": 22,
+    "art": 65,
+    "asiaho": 65,
+    "badalove": 65,
     "baekya": 22,
     "bigboss24": 22,
     "bluefc": 22,
@@ -1244,7 +1244,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4665,7 +4665,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7982,7 +7982,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -11258,7 +11258,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14408,7 +14408,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -17682,7 +17682,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21019,7 +21019,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24249,7 +24249,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27357,7 +27357,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30423,7 +30423,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33468,7 +33468,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -36281,7 +36281,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -39135,7 +39135,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -42111,7 +42111,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -45071,7 +45071,7 @@
       "status": "open",
       "statusText": "엘리스호 바로예약 어종 : 광어,우럭,열기,노래미,볼락 / 다운샷,똥침,루어,생미끼,생미끼 외수질,선상,어초,지깅,침선 운항시간 : 04:30 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://alice.sunsang24.com/ship/schedule_fleet/202701"
     },
