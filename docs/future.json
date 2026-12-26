@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:40:09.953Z",
+  "generatedAt": "2026-12-26T21:57:06.845Z",
   "horizonDays": 90,
   "cursors": {
     "7": 64,
@@ -208,14 +208,14 @@
     "jh": 22,
     "jinpro": 64,
     "jjanggu": 22,
-    "juliana": 22,
-    "jungwonho": 22,
-    "kangnam": 22,
-    "keoyang": 22,
-    "kingstar": 22,
-    "kingstarho": 22,
-    "ksnaksi": 22,
-    "ktg": 22,
+    "juliana": 64,
+    "jungwonho": 64,
+    "kangnam": 64,
+    "keoyang": 64,
+    "kingstar": 64,
+    "kingstarho": 64,
+    "ksnaksi": 64,
+    "ktg": 64,
     "lucy": 65,
     "lukina": 22,
     "luna": 22,
@@ -4542,7 +4542,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7818,7 +7818,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10968,7 +10968,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -14242,7 +14242,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20788,7 +20788,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23875,7 +23875,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26941,7 +26941,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29986,7 +29986,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32799,7 +32799,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35653,7 +35653,7 @@
       "status": "open",
       "statusText": "킹스타호 바로예약 어종 : 광어,우럭,열기 / 어초,침선 운항시간 : 04:30 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 21,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://kingstarho.sunsang24.com/ship/schedule_fleet/202701"
     },
