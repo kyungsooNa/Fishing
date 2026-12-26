@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:26:40.658Z",
+  "generatedAt": "2026-12-26T00:28:09.339Z",
   "horizonDays": 90,
   "cursors": {
     "7": 65,
@@ -132,14 +132,14 @@
     "welcome": 65,
     "yejiqueen": 65,
     "yeongjae": 65,
-    "yong": 22,
-    "yongma": 22,
-    "ysoceanstar": 22,
-    "yurimho": 22,
-    "eungabi": 22,
-    "ocpro": 22,
+    "yong": 65,
+    "yongma": 65,
+    "ysoceanstar": 65,
+    "yurimho": 65,
+    "eungabi": 65,
+    "ocpro": 65,
     "supernova": 22,
-    "goldenbaek": 22,
+    "goldenbaek": 65,
     "blueocean2": 69,
     "daehan": 22,
     "nature": 22,
@@ -47884,7 +47884,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -49374,7 +49374,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -50885,7 +50885,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -52376,7 +52376,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -53846,7 +53846,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -55379,7 +55379,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -56849,7 +56849,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -58319,7 +58319,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -59789,7 +59789,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -61196,7 +61196,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -62603,7 +62603,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -64514,7 +64514,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -66528,9 +66528,9 @@
       "species": "우럭·열기",
       "tide": "13물",
       "status": "open",
-      "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -68628,7 +68628,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -70686,7 +70686,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -72760,7 +72760,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -74752,7 +74752,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -76620,7 +76620,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -78740,7 +78740,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -80960,7 +80960,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -83243,7 +83243,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -85364,7 +85364,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -87359,7 +87359,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -89396,7 +89396,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -91411,7 +91411,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -92879,7 +92879,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -94510,7 +94510,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -96166,7 +96166,7 @@
       "status": "open",
       "statusText": "은가비호 바로예약 어종 : 우럭,열기 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://eungabi.sunsang24.com/ship/schedule_fleet/202702"
     },
