@@ -1,26 +1,25 @@
 {
-  "generatedAt": "2026-12-26T06:25:23.743Z",
+  "generatedAt": "2026-12-26T12:50:20.075Z",
   "collection": {
-    "startedAt": "2026-12-26T06:25:23.743Z",
+    "startedAt": "2026-12-26T12:50:20.075Z",
     "scope": {
-      "type": "adapter",
-      "value": "sunsang24"
+      "type": "all"
     },
-    "total": 153,
+    "total": 264,
     "success": 8,
-    "failed": 0,
-    "skipped": 145,
-    "runId": "51907867894",
-    "runUrl": "https://github.com/kyungsooNa/Fishing/actions/runs/51907867894"
+    "failed": 5,
+    "skipped": 251,
+    "runId": "51950108237",
+    "runUrl": "https://github.com/kyungsooNa/Fishing/actions/runs/51950108237"
   },
   "rotation": {
-    "sunsang24.com": "juliana",
-    "platform:thefishing": "mansu"
+    "sunsang24.com": "lucy",
+    "platform:thefishing": "teamhanpro"
   },
   "sites": {
     "7": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.781Z",
+      "at": "2026-12-26T12:50:20.106Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T05:40:34.162Z",
@@ -35,7 +34,7 @@
     },
     "eungabi": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.754Z",
+      "at": "2026-12-26T12:50:20.083Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:28:43.680Z",
@@ -50,7 +49,7 @@
     },
     "ocpro": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.763Z",
+      "at": "2026-12-26T12:50:20.091Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T00:28:52.917Z",
@@ -65,7 +64,7 @@
     },
     "supernova": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.765Z",
+      "at": "2026-12-26T12:50:20.093Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-20T13:53:45.434Z",
@@ -80,7 +79,7 @@
     },
     "goldenbaek": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.765Z",
+      "at": "2026-12-26T12:50:20.093Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 28,
       "keptFrom": "2026-12-26T00:29:07.649Z",
@@ -95,7 +94,7 @@
     },
     "blueocean2": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.767Z",
+      "at": "2026-12-26T12:50:20.095Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-21T22:51:33.035Z",
@@ -110,7 +109,7 @@
     },
     "daehan": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.767Z",
+      "at": "2026-12-26T12:50:20.095Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 13,
       "keptFrom": "2026-12-26T05:39:17.621Z",
@@ -125,7 +124,7 @@
     },
     "monster": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.268Z",
+      "at": "2026-12-26T12:51:51.133Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T06:53:16.544Z",
@@ -139,7 +138,7 @@
     },
     "ssfish": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.269Z",
+      "at": "2026-12-26T12:51:51.133Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 28,
       "keptFrom": "2026-12-10T06:53:26.827Z",
@@ -153,12 +152,11 @@
     },
     "hifishing": {
       "ok": false,
-      "at": "2026-12-26T05:39:17.622Z",
-      "error": "30000ms 안에 응답이 없습니다 — 30.5초 만에",
+      "at": "2026-12-26T12:51:51.134Z",
+      "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-23T18:23:34.504Z",
-      "lastSelectedAt": "2026-12-26T05:39:17.622Z",
-      "timeoutStreak": 2,
+      "skipped": "platform-timeout",
       "name": "대천항 하이피싱",
       "platform": "더피싱(상세)",
       "url": "https://www.hifishing.net/m/index.php?mid=bk",
@@ -168,12 +166,11 @@
     },
     "eugeneho": {
       "ok": false,
-      "at": "2026-12-26T05:39:48.258Z",
-      "error": "30000ms 안에 응답이 없습니다 — 30.6초 만에",
+      "at": "2026-12-26T12:51:51.134Z",
+      "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:53:49.061Z",
-      "lastSelectedAt": "2026-12-26T05:39:48.258Z",
-      "timeoutStreak": 2,
+      "skipped": "platform-timeout",
       "name": "오천항 유진호",
       "platform": "더피싱(상세)",
       "url": "https://www.eugeneho.kr/m/index.php?mid=bk",
@@ -183,12 +180,11 @@
     },
     "mansu": {
       "ok": false,
-      "at": "2026-12-26T05:40:18.901Z",
-      "error": "30000ms 안에 응답이 없습니다 — 30.3초 만에",
+      "at": "2026-12-26T12:51:51.134Z",
+      "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:53:59.234Z",
-      "lastSelectedAt": "2026-12-26T05:40:18.901Z",
-      "timeoutStreak": 2,
+      "skipped": "platform-timeout",
       "name": "영흥도 만수피싱",
       "platform": "더피싱(상세)",
       "url": "https://xn--lz2bu5mvsau18c.kr/m/index.php?mid=bk",
@@ -198,11 +194,12 @@
     },
     "lureschool": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.228Z",
-      "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
+      "at": "2026-12-26T12:50:20.253Z",
+      "error": "30000ms 안에 응답이 없습니다 — 30.2초 만에",
       "count": 12,
       "keptFrom": "2026-12-10T06:54:09.730Z",
-      "skipped": "platform-timeout",
+      "lastSelectedAt": "2026-12-26T12:50:20.253Z",
+      "timeoutStreak": 2,
       "name": "오천항 루어스쿨 발키리호",
       "platform": "더피싱(상세)",
       "url": "http://www.xn--2s2b21pgpc0m80y16e.com/m/index.php?mid=bk",
@@ -212,11 +209,12 @@
     },
     "jstar": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.228Z",
-      "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
+      "at": "2026-12-26T12:50:50.555Z",
+      "error": "30000ms 안에 응답이 없습니다 — 30.4초 만에",
       "count": 4,
       "keptFrom": "2026-12-10T06:54:19.998Z",
-      "skipped": "platform-timeout",
+      "lastSelectedAt": "2026-12-26T12:50:50.555Z",
+      "timeoutStreak": 2,
       "name": "전곡항 스타피싱",
       "platform": "더피싱(상세)",
       "url": "https://jstar.thefishing.kr/index.php?mid=bk",
@@ -226,11 +224,11 @@
     },
     "blueseaho": {
       "ok": false,
-      "at": "2026-12-26T05:39:17.622Z",
+      "at": "2026-12-26T12:50:20.254Z",
       "error": "출조 행을 못 찾았습니다 — 예약 목록이 있는 주소가 맞는지 확인하세요 (--dump)",
       "count": 0,
       "keptFrom": "2026-12-01T10:41:24.156Z",
-      "lastSelectedAt": "2026-12-26T05:39:17.622Z",
+      "lastSelectedAt": "2026-12-26T12:50:20.254Z",
       "name": "오천항 푸른바다낚시",
       "platform": "자체",
       "url": "http://blueseaho.com/reservation",
@@ -240,11 +238,12 @@
     },
     "teamhanpro": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.228Z",
-      "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
+      "at": "2026-12-26T12:51:20.919Z",
+      "error": "30000ms 안에 응답이 없습니다 — 30.2초 만에",
       "count": 0,
       "keptFrom": "2026-10-23T18:24:26.798Z",
-      "skipped": "platform-timeout",
+      "lastSelectedAt": "2026-12-26T12:51:20.919Z",
+      "timeoutStreak": 2,
       "name": "오천항 팀한프로",
       "platform": "더피싱(상세)",
       "url": "https://teamhanpro.com/m/index.php?mid=bk",
@@ -254,7 +253,7 @@
     },
     "blackpig": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.228Z",
+      "at": "2026-12-26T12:51:51.108Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:54:38.261Z",
@@ -268,7 +267,7 @@
     },
     "healing": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.229Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 1,
       "keptFrom": "2026-12-10T06:54:48.545Z",
@@ -282,7 +281,7 @@
     },
     "daejinmcp": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.229Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:54:58.971Z",
@@ -296,7 +295,7 @@
     },
     "hanpro": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.229Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:55:09.158Z",
@@ -310,7 +309,7 @@
     },
     "raraho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.229Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 1,
       "keptFrom": "2026-12-10T06:55:19.512Z",
@@ -324,7 +323,7 @@
     },
     "napoliho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.229Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:55:29.495Z",
@@ -338,7 +337,7 @@
     },
     "bumblebee": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.230Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T06:55:40.411Z",
@@ -352,11 +351,11 @@
     },
     "friendho": {
       "ok": false,
-      "at": "2026-12-26T05:39:17.622Z",
+      "at": "2026-12-26T12:50:20.254Z",
       "error": "국내에서만 열리는 선사라 해외 러너에서는 요청하지 않습니다 — 로컬 모니터가 수집합니다",
       "count": 0,
       "keptFrom": "2026-09-21T07:36:33.026Z",
-      "lastSelectedAt": "2026-12-26T05:39:17.622Z",
+      "lastSelectedAt": "2026-12-26T12:50:20.254Z",
       "skipped": "domestic-only",
       "name": "오천항 프랜드피싱",
       "platform": "자체",
@@ -367,7 +366,7 @@
     },
     "chungma": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.230Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:55:51.170Z",
@@ -381,12 +380,11 @@
     },
     "uijiho": {
       "ok": false,
-      "at": "2026-12-26T05:39:17.622Z",
-      "error": "30000ms 안에 응답이 없습니다 — 30.3초 만에",
+      "at": "2026-12-26T12:50:20.254Z",
+      "error": "HTTP 404 Not Found — 0.6초 만에",
       "count": 0,
       "keptFrom": "2026-09-15T07:38:45.897Z",
-      "lastSelectedAt": "2026-12-26T05:39:17.622Z",
-      "timeoutStreak": 4,
+      "lastSelectedAt": "2026-12-26T12:50:20.254Z",
       "name": "의지호",
       "platform": "자체",
       "url": "http://uijiho.com/month_view.php?strt=0&tb=2&tbnr=4",
@@ -396,7 +394,7 @@
     },
     "chungkwang": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.230Z",
+      "at": "2026-12-26T12:51:51.109Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 18,
       "keptFrom": "2026-12-10T06:56:01.549Z",
@@ -410,7 +408,7 @@
     },
     "chungnamho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.231Z",
+      "at": "2026-12-26T12:51:51.110Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 17,
       "keptFrom": "2026-12-10T06:56:11.885Z",
@@ -424,7 +422,7 @@
     },
     "fishinggate": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.768Z",
+      "at": "2026-12-26T12:50:20.095Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 260,
       "keptFrom": "2026-12-26T05:39:24.809Z",
@@ -439,7 +437,7 @@
     },
     "nature": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.775Z",
+      "at": "2026-12-26T12:50:20.101Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T05:40:00.789Z",
@@ -454,7 +452,7 @@
     },
     "bj": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.777Z",
+      "at": "2026-12-26T12:50:20.103Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T05:40:10.167Z",
@@ -469,7 +467,7 @@
     },
     "dongmun": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.778Z",
+      "at": "2026-12-26T12:50:20.104Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-12T08:31:03.208Z",
@@ -484,7 +482,7 @@
     },
     "2018miracle": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.779Z",
+      "at": "2026-12-26T12:50:20.104Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T05:40:24.804Z",
@@ -499,7 +497,7 @@
     },
     "ace": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.781Z",
+      "at": "2026-12-26T12:50:20.106Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T06:15:17.907Z",
@@ -514,7 +512,7 @@
     },
     "alice": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.781Z",
+      "at": "2026-12-26T12:50:20.106Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:15:25.322Z",
@@ -529,7 +527,7 @@
     },
     "aqua": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.783Z",
+      "at": "2026-12-26T12:50:20.108Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:15:34.650Z",
@@ -544,7 +542,7 @@
     },
     "arakhaeng": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.784Z",
+      "at": "2026-12-26T12:50:20.109Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 4,
       "keptFrom": "2026-12-26T06:15:43.240Z",
@@ -559,7 +557,7 @@
     },
     "arirang": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.786Z",
+      "at": "2026-12-26T12:50:20.109Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-06T03:51:57.496Z",
@@ -574,7 +572,7 @@
     },
     "art": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.786Z",
+      "at": "2026-12-26T12:50:20.109Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:15:58.312Z",
@@ -589,7 +587,7 @@
     },
     "asiaho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.786Z",
+      "at": "2026-12-26T12:50:20.111Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 9,
       "keptFrom": "2026-12-26T06:16:07.087Z",
@@ -604,7 +602,7 @@
     },
     "badalove": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.787Z",
+      "at": "2026-12-26T12:50:20.111Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:16:16.279Z",
@@ -619,7 +617,7 @@
     },
     "baekya": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.788Z",
+      "at": "2026-12-26T12:50:20.112Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:16:53.978Z",
@@ -634,7 +632,7 @@
     },
     "bigboss24": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.790Z",
+      "at": "2026-12-26T12:50:20.113Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T06:17:10.368Z",
@@ -649,7 +647,7 @@
     },
     "bluefc": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.790Z",
+      "at": "2026-12-26T12:50:20.113Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 84,
       "keptFrom": "2026-12-26T06:17:01.395Z",
@@ -664,7 +662,7 @@
     },
     "boas": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.796Z",
+      "at": "2026-12-26T12:50:20.118Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:17:18.847Z",
@@ -679,7 +677,7 @@
     },
     "boss": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.798Z",
+      "at": "2026-12-26T12:50:20.119Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 80,
       "keptFrom": "2026-12-26T06:17:27.840Z",
@@ -694,7 +692,7 @@
     },
     "busung": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.804Z",
+      "at": "2026-12-26T12:50:20.124Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:17:36.788Z",
@@ -709,7 +707,7 @@
     },
     "chambada": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.806Z",
+      "at": "2026-12-26T12:50:20.126Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 11,
       "keptFrom": "2026-12-26T06:17:45.903Z",
@@ -724,7 +722,7 @@
     },
     "cherryfish": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.807Z",
+      "at": "2026-12-26T12:50:20.127Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-26T06:17:54.899Z",
@@ -739,7 +737,7 @@
     },
     "chf": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.808Z",
+      "at": "2026-12-26T12:50:20.128Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 68,
       "keptFrom": "2026-12-26T06:18:22.155Z",
@@ -754,7 +752,7 @@
     },
     "cjh": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.813Z",
+      "at": "2026-12-26T12:50:20.132Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-26T06:18:29.658Z",
@@ -769,7 +767,7 @@
     },
     "d": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.814Z",
+      "at": "2026-12-26T12:50:20.132Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 18,
       "keptFrom": "2026-12-26T06:18:38.604Z",
@@ -784,7 +782,7 @@
     },
     "daebak": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.814Z",
+      "at": "2026-12-26T12:50:20.133Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-04T07:32:48.445Z",
@@ -799,7 +797,7 @@
     },
     "daejinvictory": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.814Z",
+      "at": "2026-12-26T12:50:20.133Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:18:53.242Z",
@@ -814,7 +812,7 @@
     },
     "daon": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.816Z",
+      "at": "2026-12-26T12:50:20.134Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:19:02.756Z",
@@ -829,7 +827,7 @@
     },
     "dasol": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.817Z",
+      "at": "2026-12-26T12:50:20.135Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 19,
       "keptFrom": "2026-12-26T06:19:11.552Z",
@@ -844,7 +842,7 @@
     },
     "dragonfishing": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.817Z",
+      "at": "2026-12-26T12:50:20.136Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:19:20.261Z",
@@ -859,7 +857,7 @@
     },
     "dream": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.819Z",
+      "at": "2026-12-26T12:50:20.137Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-11-16T11:09:22.487Z",
@@ -874,7 +872,7 @@
     },
     "eagleho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.231Z",
+      "at": "2026-12-26T12:51:51.111Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:56:22.266Z",
@@ -888,7 +886,7 @@
     },
     "eagles": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.819Z",
+      "at": "2026-12-26T12:50:20.137Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 63,
       "keptFrom": "2026-12-26T06:19:46.525Z",
@@ -903,7 +901,7 @@
     },
     "ebada": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.822Z",
+      "at": "2026-12-26T12:50:20.140Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 22,
       "keptFrom": "2026-12-26T06:19:54.991Z",
@@ -918,7 +916,7 @@
     },
     "emerald": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.823Z",
+      "at": "2026-12-26T12:50:20.141Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:20:08.797Z",
@@ -933,7 +931,7 @@
     },
     "enjoy": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.824Z",
+      "at": "2026-12-26T12:50:20.142Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-26T06:20:17.810Z",
@@ -948,7 +946,7 @@
     },
     "eunhasuho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.825Z",
+      "at": "2026-12-26T12:50:20.143Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T06:20:26.832Z",
@@ -963,7 +961,7 @@
     },
     "fishbank": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.828Z",
+      "at": "2026-12-26T12:50:20.145Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-11-30T01:04:11.304Z",
@@ -978,7 +976,7 @@
     },
     "fishhunter": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.828Z",
+      "at": "2026-12-26T12:50:20.145Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:20:41.820Z",
@@ -993,7 +991,7 @@
     },
     "gagaho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.830Z",
+      "at": "2026-12-26T12:50:20.147Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 72,
       "keptFrom": "2026-12-26T06:21:10.331Z",
@@ -1008,7 +1006,7 @@
     },
     "galchiho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.835Z",
+      "at": "2026-12-26T12:50:20.151Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 22,
       "keptFrom": "2026-12-26T06:21:17.852Z",
@@ -1023,7 +1021,7 @@
     },
     "gdcompany": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.836Z",
+      "at": "2026-12-26T12:50:20.152Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 23,
       "keptFrom": "2026-12-26T06:21:26.854Z",
@@ -1038,7 +1036,7 @@
     },
     "genieyonghan": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.837Z",
+      "at": "2026-12-26T12:50:20.153Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T06:21:35.758Z",
@@ -1053,7 +1051,7 @@
     },
     "giant": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.839Z",
+      "at": "2026-12-26T12:50:20.155Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-26T06:21:44.855Z",
@@ -1068,7 +1066,7 @@
     },
     "goaraho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.839Z",
+      "at": "2026-12-26T12:50:20.155Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T06:21:53.757Z",
@@ -1083,7 +1081,7 @@
     },
     "goldatsr": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.840Z",
+      "at": "2026-12-26T12:50:20.155Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:22:02.467Z",
@@ -1098,7 +1096,7 @@
     },
     "gonghyeonjin": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.841Z",
+      "at": "2026-12-26T12:50:20.156Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 63,
       "keptFrom": "2026-12-26T06:22:11.729Z",
@@ -1113,7 +1111,7 @@
     },
     "gosu": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.845Z",
+      "at": "2026-12-26T12:50:20.160Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 10,
       "keptFrom": "2026-12-26T06:22:36.701Z",
@@ -1128,7 +1126,7 @@
     },
     "gsseven": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.846Z",
+      "at": "2026-12-26T12:50:20.160Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 26,
       "keptFrom": "2026-12-26T06:22:43.961Z",
@@ -1143,7 +1141,7 @@
     },
     "gudiho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.848Z",
+      "at": "2026-12-26T12:50:20.162Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:22:52.995Z",
@@ -1158,7 +1156,7 @@
     },
     "gukbo": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.848Z",
+      "at": "2026-12-26T12:50:20.163Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:23:01.619Z",
@@ -1173,7 +1171,7 @@
     },
     "gull": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.849Z",
+      "at": "2026-12-26T12:50:20.164Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T06:23:10.833Z",
@@ -1188,7 +1186,7 @@
     },
     "gundam": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.849Z",
+      "at": "2026-12-26T12:50:20.164Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:23:20.147Z",
@@ -1203,7 +1201,7 @@
     },
     "gunsannaksi": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.850Z",
+      "at": "2026-12-26T12:50:20.165Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 145,
       "keptFrom": "2026-12-26T06:23:28.678Z",
@@ -1218,7 +1216,7 @@
     },
     "gyeongjuho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.856Z",
+      "at": "2026-12-26T12:50:20.171Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-26T06:23:38.142Z",
@@ -1233,7 +1231,7 @@
     },
     "haemaho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.857Z",
+      "at": "2026-12-26T12:50:20.172Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-14T04:43:06.092Z",
@@ -1248,7 +1246,7 @@
     },
     "hanareum": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.857Z",
+      "at": "2026-12-26T12:50:20.172Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-23T05:49:12.718Z",
@@ -1263,7 +1261,7 @@
     },
     "hanbada": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.857Z",
+      "at": "2026-12-26T12:50:20.172Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:24:00.879Z",
@@ -1278,7 +1276,7 @@
     },
     "harmony": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.858Z",
+      "at": "2026-12-26T12:50:20.173Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:24:08.069Z",
@@ -1293,7 +1291,7 @@
     },
     "healingho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.859Z",
+      "at": "2026-12-26T12:50:20.175Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 22,
       "keptFrom": "2026-12-26T06:24:29.085Z",
@@ -1308,7 +1306,7 @@
     },
     "heeyoung": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.860Z",
+      "at": "2026-12-26T12:50:20.176Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T06:24:38.344Z",
@@ -1323,7 +1321,7 @@
     },
     "hunterfishing": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.862Z",
+      "at": "2026-12-26T12:50:20.177Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 17,
       "keptFrom": "2026-12-26T06:24:47.298Z",
@@ -1338,7 +1336,7 @@
     },
     "jangbogo": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.862Z",
+      "at": "2026-12-26T12:50:20.178Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T06:24:56.283Z",
@@ -1352,11 +1350,13 @@
       "addedBy": "discover"
     },
     "jangbogofishing": {
-      "ok": true,
-      "at": "2026-12-26T06:25:23.948Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.178Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
+      "count": 21,
+      "keptFrom": "2026-12-26T06:25:23.948Z",
       "lastSelectedAt": "2026-12-26T06:25:23.948Z",
-      "count": 22,
-      "futureCount": 15,
+      "skipped": "rotation",
       "name": "장보고호",
       "platform": "선상24",
       "url": "https://jangbogofishing.sunsang24.com",
@@ -1365,10 +1365,13 @@
       "addedBy": "discover"
     },
     "janggofish": {
-      "ok": true,
-      "at": "2026-12-26T06:25:30.958Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.178Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
+      "count": 5,
+      "keptFrom": "2026-12-26T06:25:30.958Z",
       "lastSelectedAt": "2026-12-26T06:25:30.958Z",
-      "count": 6,
+      "skipped": "rotation",
       "name": "태풍호",
       "platform": "선상24",
       "url": "https://janggofish.sunsang24.com",
@@ -1377,11 +1380,13 @@
       "addedBy": "discover"
     },
     "jeilfishing": {
-      "ok": true,
-      "at": "2026-12-26T06:25:39.965Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.179Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
+      "count": 21,
+      "keptFrom": "2026-12-26T06:25:39.965Z",
       "lastSelectedAt": "2026-12-26T06:25:39.965Z",
-      "count": 22,
-      "futureCount": 15,
+      "skipped": "rotation",
       "name": "제일피싱호",
       "platform": "선상24",
       "url": "https://jeilfishing.sunsang24.com",
@@ -1390,11 +1395,13 @@
       "addedBy": "discover"
     },
     "jejutv": {
-      "ok": true,
-      "at": "2026-12-26T06:25:48.939Z",
-      "lastSelectedAt": "2026-12-26T06:25:48.939Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.179Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 19,
-      "futureCount": 43,
+      "keptFrom": "2026-12-26T06:25:48.939Z",
+      "lastSelectedAt": "2026-12-26T06:25:48.939Z",
+      "skipped": "rotation",
       "name": "제주갈치TV호",
       "platform": "선상24",
       "url": "https://jejutv.sunsang24.com",
@@ -1403,10 +1410,13 @@
       "addedBy": "discover"
     },
     "jh": {
-      "ok": true,
-      "at": "2026-12-26T06:25:58.260Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.180Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
+      "count": 5,
+      "keptFrom": "2026-12-26T06:25:58.260Z",
       "lastSelectedAt": "2026-12-26T06:25:58.260Z",
-      "count": 6,
+      "skipped": "rotation",
       "name": "정환호",
       "platform": "선상24",
       "url": "https://jh.sunsang24.com",
@@ -1415,11 +1425,13 @@
       "addedBy": "discover"
     },
     "jinpro": {
-      "ok": true,
-      "at": "2026-12-26T06:26:06.905Z",
-      "lastSelectedAt": "2026-12-26T06:26:06.905Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.180Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 40,
-      "futureCount": 86,
+      "keptFrom": "2026-12-26T06:26:06.905Z",
+      "lastSelectedAt": "2026-12-26T06:26:06.905Z",
+      "skipped": "rotation",
       "name": "1호",
       "platform": "선상24",
       "url": "https://jinpro.sunsang24.com",
@@ -1428,11 +1440,13 @@
       "addedBy": "discover"
     },
     "jjanggu": {
-      "ok": true,
-      "at": "2026-12-26T06:26:15.931Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.182Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
+      "count": 21,
+      "keptFrom": "2026-12-26T06:26:15.931Z",
       "lastSelectedAt": "2026-12-26T06:26:15.931Z",
-      "count": 22,
-      "futureCount": 15,
+      "skipped": "rotation",
       "name": "짱구호",
       "platform": "선상24",
       "url": "https://jjanggu.sunsang24.com",
@@ -1441,10 +1455,13 @@
       "addedBy": "discover"
     },
     "juliana": {
-      "ok": true,
-      "at": "2026-12-26T06:26:24.932Z",
+      "ok": false,
+      "at": "2026-12-26T12:50:20.183Z",
+      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
+      "count": 5,
+      "keptFrom": "2026-12-26T06:26:24.932Z",
       "lastSelectedAt": "2026-12-26T06:26:24.932Z",
-      "count": 6,
+      "skipped": "rotation",
       "name": "줄리아나호",
       "platform": "선상24",
       "url": "https://juliana.sunsang24.com",
@@ -1453,13 +1470,11 @@
       "addedBy": "discover"
     },
     "jungwonho": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.862Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 21,
-      "keptFrom": "2026-12-25T20:30:19.710Z",
-      "lastSelectedAt": "2026-12-25T20:30:19.710Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:50:20.253Z",
+      "lastSelectedAt": "2026-12-26T12:50:20.253Z",
+      "count": 22,
+      "futureCount": 15,
       "name": "정원호",
       "platform": "선상24",
       "url": "https://jungwonho.sunsang24.com",
@@ -1469,7 +1484,7 @@
     },
     "jungwonnaksi": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.232Z",
+      "at": "2026-12-26T12:51:51.111Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 14,
       "keptFrom": "2026-12-10T06:56:32.402Z",
@@ -1482,13 +1497,11 @@
       "addedBy": null
     },
     "kangnam": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.863Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 21,
-      "keptFrom": "2026-12-25T20:30:49.388Z",
-      "lastSelectedAt": "2026-12-25T20:30:49.388Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:50:27.836Z",
+      "lastSelectedAt": "2026-12-26T12:50:27.836Z",
+      "count": 22,
+      "futureCount": 43,
       "name": "강남호",
       "platform": "선상24",
       "url": "https://kangnam.sunsang24.com",
@@ -1497,13 +1510,10 @@
       "addedBy": "discover"
     },
     "keoyang": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.864Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 5,
-      "keptFrom": "2026-12-25T20:30:56.938Z",
-      "lastSelectedAt": "2026-12-25T20:30:56.938Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:50:37.038Z",
+      "lastSelectedAt": "2026-12-26T12:50:37.038Z",
+      "count": 6,
       "name": "거양호",
       "platform": "선상24",
       "url": "https://keoyang.sunsang24.com",
@@ -1512,13 +1522,11 @@
       "addedBy": "discover"
     },
     "kingstar": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.864Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 21,
-      "keptFrom": "2026-12-25T20:31:05.810Z",
-      "lastSelectedAt": "2026-12-25T20:31:05.810Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:50:45.898Z",
+      "lastSelectedAt": "2026-12-26T12:50:45.898Z",
+      "count": 22,
+      "futureCount": 43,
       "name": "킹스타호",
       "platform": "선상24",
       "url": "https://kingstar.sunsang24.com",
@@ -1527,13 +1535,11 @@
       "addedBy": "discover"
     },
     "kingstarho": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.865Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 21,
-      "keptFrom": "2026-12-25T20:31:14.883Z",
-      "lastSelectedAt": "2026-12-25T20:31:14.883Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:50:54.903Z",
+      "lastSelectedAt": "2026-12-26T12:50:54.903Z",
+      "count": 22,
+      "futureCount": 15,
       "name": "킹스타호",
       "platform": "선상24",
       "url": "https://kingstarho.sunsang24.com",
@@ -1542,13 +1548,11 @@
       "addedBy": "discover"
     },
     "ksnaksi": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.866Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 6,
-      "keptFrom": "2026-12-25T20:31:23.578Z",
-      "lastSelectedAt": "2026-12-25T20:31:23.578Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:51:03.475Z",
+      "lastSelectedAt": "2026-12-26T12:51:03.475Z",
+      "count": 5,
+      "futureCount": 1,
       "name": "리더호",
       "platform": "선상24",
       "url": "https://ksnaksi.sunsang24.com",
@@ -1557,13 +1561,11 @@
       "addedBy": "discover"
     },
     "ktg": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.866Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 20,
-      "keptFrom": "2026-12-25T20:31:32.968Z",
-      "lastSelectedAt": "2026-12-25T20:31:32.968Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:51:12.857Z",
+      "lastSelectedAt": "2026-12-26T12:51:12.857Z",
+      "count": 21,
+      "futureCount": 43,
       "name": "강태공호",
       "platform": "선상24",
       "url": "https://ktg.sunsang24.com",
@@ -1572,13 +1574,10 @@
       "addedBy": "discover"
     },
     "lucy": {
-      "ok": false,
-      "at": "2026-12-26T06:25:23.867Z",
-      "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
-      "count": 5,
-      "keptFrom": "2026-12-25T20:31:41.902Z",
-      "lastSelectedAt": "2026-12-25T20:31:41.902Z",
-      "skipped": "rotation",
+      "ok": true,
+      "at": "2026-12-26T12:51:21.537Z",
+      "lastSelectedAt": "2026-12-26T12:51:21.537Z",
+      "count": 6,
       "name": "루시호",
       "platform": "선상24",
       "url": "https://lucy.sunsang24.com",
@@ -1588,7 +1587,7 @@
     },
     "lukina": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.867Z",
+      "at": "2026-12-26T12:50:20.183Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 6,
       "keptFrom": "2026-12-25T20:31:50.552Z",
@@ -1603,7 +1602,7 @@
     },
     "luna": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.867Z",
+      "at": "2026-12-26T12:50:20.183Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-25T23:51:47.373Z",
@@ -1618,7 +1617,7 @@
     },
     "macgyver": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.868Z",
+      "at": "2026-12-26T12:50:20.183Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 35,
       "keptFrom": "2026-12-25T23:51:54.507Z",
@@ -1633,7 +1632,7 @@
     },
     "madoross": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.869Z",
+      "at": "2026-12-26T12:50:20.184Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-25T23:52:03.868Z",
@@ -1648,7 +1647,7 @@
     },
     "manmul": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.872Z",
+      "at": "2026-12-26T12:50:20.187Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-25T23:52:12.613Z",
@@ -1663,7 +1662,7 @@
     },
     "marineho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.873Z",
+      "at": "2026-12-26T12:50:20.188Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 73,
       "keptFrom": "2026-12-25T23:52:21.372Z",
@@ -1678,7 +1677,7 @@
     },
     "mfish": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.877Z",
+      "at": "2026-12-26T12:50:20.191Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 2,
       "keptFrom": "2026-12-25T23:52:30.802Z",
@@ -1693,7 +1692,7 @@
     },
     "miracle": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.877Z",
+      "at": "2026-12-26T12:50:20.191Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-25T23:52:39.848Z",
@@ -1708,7 +1707,7 @@
     },
     "muldori": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.878Z",
+      "at": "2026-12-26T12:50:20.192Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-25T23:52:48.623Z",
@@ -1723,7 +1722,7 @@
     },
     "myway": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.878Z",
+      "at": "2026-12-26T12:50:20.193Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-10-04T01:53:56.553Z",
@@ -1738,7 +1737,7 @@
     },
     "nara": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.878Z",
+      "at": "2026-12-26T12:50:20.193Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:18:29.721Z",
@@ -1753,7 +1752,7 @@
     },
     "newhanlyo": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.880Z",
+      "at": "2026-12-26T12:50:20.196Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T00:18:36.605Z",
@@ -1768,7 +1767,7 @@
     },
     "newsky": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.883Z",
+      "at": "2026-12-26T12:50:20.198Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-03T11:49:13.076Z",
@@ -1783,7 +1782,7 @@
     },
     "newtaejinho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.883Z",
+      "at": "2026-12-26T12:50:20.198Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:18:57.615Z",
@@ -1798,7 +1797,7 @@
     },
     "ninedragon": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.884Z",
+      "at": "2026-12-26T12:50:20.199Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 12,
       "keptFrom": "2026-12-26T00:19:06.904Z",
@@ -1813,7 +1812,7 @@
     },
     "np": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.884Z",
+      "at": "2026-12-26T12:50:20.199Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:19:15.827Z",
@@ -1828,7 +1827,7 @@
     },
     "nurifish": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.885Z",
+      "at": "2026-12-26T12:50:20.200Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-11-01T06:57:28.865Z",
@@ -1843,7 +1842,7 @@
     },
     "orion": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.885Z",
+      "at": "2026-12-26T12:50:20.200Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T00:19:46.090Z",
@@ -1858,7 +1857,7 @@
     },
     "pacific": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.887Z",
+      "at": "2026-12-26T12:50:20.202Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 16,
       "keptFrom": "2026-12-26T00:19:53.651Z",
@@ -1873,7 +1872,7 @@
     },
     "parkpro": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.887Z",
+      "at": "2026-12-26T12:50:20.202Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 26,
       "keptFrom": "2026-12-26T00:20:02.644Z",
@@ -1888,7 +1887,7 @@
     },
     "pigho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.889Z",
+      "at": "2026-12-26T12:50:20.204Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-06T02:40:39.201Z",
@@ -1903,7 +1902,7 @@
     },
     "poseidon": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.889Z",
+      "at": "2026-12-26T12:50:20.204Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 8,
       "keptFrom": "2026-12-26T00:20:17.286Z",
@@ -1918,7 +1917,7 @@
     },
     "princeho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.889Z",
+      "at": "2026-12-26T12:50:20.204Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 1,
       "keptFrom": "2026-12-26T00:20:26.433Z",
@@ -1933,7 +1932,7 @@
     },
     "pro": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.889Z",
+      "at": "2026-12-26T12:50:20.204Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 69,
       "keptFrom": "2026-12-26T00:20:35.475Z",
@@ -1948,7 +1947,7 @@
     },
     "redfox": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.892Z",
+      "at": "2026-12-26T12:50:20.207Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-21T22:41:39.414Z",
@@ -1963,7 +1962,7 @@
     },
     "redpulsegs": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.892Z",
+      "at": "2026-12-26T12:50:20.207Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 11,
       "keptFrom": "2026-12-26T00:21:06.972Z",
@@ -1978,7 +1977,7 @@
     },
     "richard": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.893Z",
+      "at": "2026-12-26T12:50:20.207Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:21:14.237Z",
@@ -1993,7 +1992,7 @@
     },
     "rise": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.893Z",
+      "at": "2026-12-26T12:50:20.208Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:21:23.237Z",
@@ -2008,7 +2007,7 @@
     },
     "rkclgh": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.893Z",
+      "at": "2026-12-26T12:50:20.208Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:21:32.203Z",
@@ -2023,7 +2022,7 @@
     },
     "rosemary": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.894Z",
+      "at": "2026-12-26T12:50:20.208Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:21:41.245Z",
@@ -2038,7 +2037,7 @@
     },
     "samdeok": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.894Z",
+      "at": "2026-12-26T12:50:20.208Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:21:50.454Z",
@@ -2053,7 +2052,7 @@
     },
     "seamanho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.895Z",
+      "at": "2026-12-26T12:50:20.209Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-05T13:40:53.159Z",
@@ -2068,7 +2067,7 @@
     },
     "seo": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.895Z",
+      "at": "2026-12-26T12:50:20.209Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 53,
       "keptFrom": "2026-12-26T00:22:05.433Z",
@@ -2083,7 +2082,7 @@
     },
     "seongyeon": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.897Z",
+      "at": "2026-12-26T12:50:20.211Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 16,
       "keptFrom": "2026-12-26T00:22:28.936Z",
@@ -2098,7 +2097,7 @@
     },
     "sharkmarine": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.897Z",
+      "at": "2026-12-26T12:50:20.211Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:22:36.261Z",
@@ -2113,7 +2112,7 @@
     },
     "ship": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.898Z",
+      "at": "2026-12-26T12:50:20.211Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 0,
       "keptFrom": "2026-12-06T02:42:22.478Z",
@@ -2128,7 +2127,7 @@
     },
     "sinara": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.898Z",
+      "at": "2026-12-26T12:50:20.211Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:22:51.091Z",
@@ -2143,7 +2142,7 @@
     },
     "sinjinho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.898Z",
+      "at": "2026-12-26T12:50:20.212Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:23:00.114Z",
@@ -2158,7 +2157,7 @@
     },
     "sky": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.899Z",
+      "at": "2026-12-26T12:50:20.213Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:23:09.104Z",
@@ -2173,7 +2172,7 @@
     },
     "skyho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.899Z",
+      "at": "2026-12-26T12:50:20.213Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:23:18.097Z",
@@ -2188,7 +2187,7 @@
     },
     "smgfishing": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.900Z",
+      "at": "2026-12-26T12:50:20.213Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 6,
       "keptFrom": "2026-12-26T00:23:27.123Z",
@@ -2203,7 +2202,7 @@
     },
     "specialdream": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.900Z",
+      "at": "2026-12-26T12:50:20.214Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 63,
       "keptFrom": "2026-12-26T00:23:50.389Z",
@@ -2218,7 +2217,7 @@
     },
     "sseondeo": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.903Z",
+      "at": "2026-12-26T12:50:20.217Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-26T00:23:57.706Z",
@@ -2233,7 +2232,7 @@
     },
     "stallone": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.904Z",
+      "at": "2026-12-26T12:50:20.218Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 66,
       "keptFrom": "2026-12-26T00:24:06.319Z",
@@ -2248,7 +2247,7 @@
     },
     "star": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.909Z",
+      "at": "2026-12-26T12:50:20.222Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:24:15.746Z",
@@ -2263,7 +2262,7 @@
     },
     "stealth": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.910Z",
+      "at": "2026-12-26T12:50:20.223Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:24:24.482Z",
@@ -2278,7 +2277,7 @@
     },
     "sunghoon": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.911Z",
+      "at": "2026-12-26T12:50:20.224Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:24:33.660Z",
@@ -2293,7 +2292,7 @@
     },
     "sunstarho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.912Z",
+      "at": "2026-12-26T12:50:20.224Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 56,
       "keptFrom": "2026-12-26T00:24:42.577Z",
@@ -2308,7 +2307,7 @@
     },
     "taeanfishing": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.916Z",
+      "at": "2026-12-26T12:50:20.228Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 41,
       "keptFrom": "2026-12-26T00:24:51.630Z",
@@ -2323,7 +2322,7 @@
     },
     "taegeukho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.918Z",
+      "at": "2026-12-26T12:50:20.230Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 20,
       "keptFrom": "2026-12-26T00:25:14.114Z",
@@ -2338,7 +2337,7 @@
     },
     "taesung": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.919Z",
+      "at": "2026-12-26T12:50:20.230Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:25:21.432Z",
@@ -2353,7 +2352,7 @@
     },
     "tamra": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.922Z",
+      "at": "2026-12-26T12:50:20.232Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 22,
       "keptFrom": "2026-12-26T00:25:31.271Z",
@@ -2368,7 +2367,7 @@
     },
     "thales": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.923Z",
+      "at": "2026-12-26T12:50:20.233Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 43,
       "keptFrom": "2026-12-26T00:25:39.612Z",
@@ -2383,7 +2382,7 @@
     },
     "tpho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.926Z",
+      "at": "2026-12-26T12:50:20.235Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:25:48.245Z",
@@ -2398,7 +2397,7 @@
     },
     "twin": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.935Z",
+      "at": "2026-12-26T12:50:20.242Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 15,
       "keptFrom": "2026-12-26T00:25:57.642Z",
@@ -2413,7 +2412,7 @@
     },
     "urbis": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.936Z",
+      "at": "2026-12-26T12:50:20.242Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 52,
       "keptFrom": "2026-12-26T00:26:06.262Z",
@@ -2428,7 +2427,7 @@
     },
     "vancouver": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.938Z",
+      "at": "2026-12-26T12:50:20.244Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T00:26:15.877Z",
@@ -2443,7 +2442,7 @@
     },
     "venice": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.939Z",
+      "at": "2026-12-26T12:50:20.246Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 26,
       "keptFrom": "2026-12-26T00:26:40.939Z",
@@ -2458,7 +2457,7 @@
     },
     "veteranfishing": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.940Z",
+      "at": "2026-12-26T12:50:20.247Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:26:48.806Z",
@@ -2473,7 +2472,7 @@
     },
     "viking": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.941Z",
+      "at": "2026-12-26T12:50:20.247Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:26:57.257Z",
@@ -2488,7 +2487,7 @@
     },
     "vtrfishing": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.941Z",
+      "at": "2026-12-26T12:50:20.248Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:27:06.520Z",
@@ -2503,7 +2502,7 @@
     },
     "wangnuni": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.941Z",
+      "at": "2026-12-26T12:50:20.248Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 13,
       "keptFrom": "2026-12-26T00:27:15.789Z",
@@ -2518,7 +2517,7 @@
     },
     "welcome": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.942Z",
+      "at": "2026-12-26T12:50:20.248Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:27:24.475Z",
@@ -2533,7 +2532,7 @@
     },
     "yejiqueen": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.943Z",
+      "at": "2026-12-26T12:50:20.249Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 5,
       "keptFrom": "2026-12-26T00:27:33.933Z",
@@ -2548,7 +2547,7 @@
     },
     "yeongjae": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.943Z",
+      "at": "2026-12-26T12:50:20.249Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:27:42.281Z",
@@ -2563,7 +2562,7 @@
     },
     "yong": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.945Z",
+      "at": "2026-12-26T12:50:20.250Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 10,
       "keptFrom": "2026-12-26T00:28:09.612Z",
@@ -2578,7 +2577,7 @@
     },
     "yongma": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.945Z",
+      "at": "2026-12-26T12:50:20.251Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:28:16.642Z",
@@ -2593,7 +2592,7 @@
     },
     "ysoceanstar": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.946Z",
+      "at": "2026-12-26T12:50:20.251Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 42,
       "keptFrom": "2026-12-26T00:28:25.681Z",
@@ -2608,7 +2607,7 @@
     },
     "yurimho": {
       "ok": false,
-      "at": "2026-12-26T06:25:23.947Z",
+      "at": "2026-12-26T12:50:20.252Z",
       "error": "sunsang24.com는 한 실행에 8곳씩 돌아가며 봅니다 — 이번 차례가 아닙니다",
       "count": 21,
       "keptFrom": "2026-12-26T00:28:34.626Z",
@@ -2623,9 +2622,9 @@
     },
     "52fish": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.233Z",
+      "at": "2026-12-26T12:51:51.111Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
-      "count": 17,
+      "count": 16,
       "keptFrom": "2026-12-10T06:56:43.408Z",
       "skipped": "platform-timeout",
       "name": "52fish",
@@ -2637,7 +2636,7 @@
     },
     "5sunrise": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.233Z",
+      "at": "2026-12-26T12:51:51.112Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:56:53.901Z",
@@ -2651,7 +2650,7 @@
     },
     "acefish": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.233Z",
+      "at": "2026-12-26T12:51:51.112Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 24,
       "keptFrom": "2026-12-10T06:57:05.097Z",
@@ -2665,7 +2664,7 @@
     },
     "angel": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.234Z",
+      "at": "2026-12-26T12:51:51.112Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:57:18.085Z",
@@ -2679,7 +2678,7 @@
     },
     "aquamarine": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.235Z",
+      "at": "2026-12-26T12:51:51.112Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-23T18:27:28.687Z",
@@ -2693,7 +2692,7 @@
     },
     "asea": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.235Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-23T18:27:40.890Z",
@@ -2707,7 +2706,7 @@
     },
     "badafish": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.235Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 5,
       "keptFrom": "2026-12-10T06:57:47.475Z",
@@ -2721,7 +2720,7 @@
     },
     "badasarang": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.235Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 5,
       "keptFrom": "2026-12-10T06:57:59.209Z",
@@ -2735,7 +2734,7 @@
     },
     "bokseong": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.235Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 4,
       "keptFrom": "2026-12-10T06:58:11.304Z",
@@ -2749,7 +2748,7 @@
     },
     "baekdusan": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.236Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:58:23.219Z",
@@ -2763,7 +2762,7 @@
     },
     "bestho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.236Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T06:58:35.106Z",
@@ -2777,7 +2776,7 @@
     },
     "bgsho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.236Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:58:47.458Z",
@@ -2791,7 +2790,7 @@
     },
     "bikini": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.236Z",
+      "at": "2026-12-26T12:51:51.113Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:58:59.203Z",
@@ -2805,7 +2804,7 @@
     },
     "bless": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.236Z",
+      "at": "2026-12-26T12:51:51.114Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 24,
       "keptFrom": "2026-12-10T06:59:11.361Z",
@@ -2819,7 +2818,7 @@
     },
     "cgho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.237Z",
+      "at": "2026-12-26T12:51:51.114Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:59:23.828Z",
@@ -2833,7 +2832,7 @@
     },
     "champion": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.238Z",
+      "at": "2026-12-26T12:51:51.114Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:59:35.287Z",
@@ -2847,7 +2846,7 @@
     },
     "choice": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.238Z",
+      "at": "2026-12-26T12:51:51.115Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 15,
       "keptFrom": "2026-12-10T06:59:47.219Z",
@@ -2861,7 +2860,7 @@
     },
     "chungwoon": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.239Z",
+      "at": "2026-12-26T12:51:51.115Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-23T18:30:05.204Z",
@@ -2875,7 +2874,7 @@
     },
     "daeyang": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.239Z",
+      "at": "2026-12-26T12:51:51.115Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:06:41.103Z",
@@ -2889,9 +2888,9 @@
     },
     "djfishing": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.239Z",
+      "at": "2026-12-26T12:51:51.115Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
-      "count": 22,
+      "count": 21,
       "keptFrom": "2026-12-10T07:00:17.272Z",
       "skipped": "platform-timeout",
       "name": "우리바다호",
@@ -2903,7 +2902,7 @@
     },
     "dolphin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.239Z",
+      "at": "2026-12-26T12:51:51.116Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:00:29.303Z",
@@ -2917,7 +2916,7 @@
     },
     "doublek": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.240Z",
+      "at": "2026-12-26T12:51:51.116Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 11,
       "keptFrom": "2026-12-10T07:00:41.317Z",
@@ -2931,7 +2930,7 @@
     },
     "eoulim": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.240Z",
+      "at": "2026-12-26T12:51:51.116Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:07:26.991Z",
@@ -2945,7 +2944,7 @@
     },
     "flex": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.240Z",
+      "at": "2026-12-26T12:51:51.116Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 11,
       "keptFrom": "2026-12-10T07:01:02.291Z",
@@ -2959,7 +2958,7 @@
     },
     "fmania": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.241Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:07:50.889Z",
@@ -2973,7 +2972,7 @@
     },
     "haeduk": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.241Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:01:23.447Z",
@@ -2987,7 +2986,7 @@
     },
     "hansol": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.241Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-09-15T13:44:59.769Z",
@@ -3001,7 +3000,7 @@
     },
     "hhj": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.241Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:01:37.872Z",
@@ -3015,7 +3014,7 @@
     },
     "hohae": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.241Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:01:50.237Z",
@@ -3029,7 +3028,7 @@
     },
     "hongwonhang": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.242Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:02:02.290Z",
@@ -3043,7 +3042,7 @@
     },
     "ilsin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.242Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:02:14.556Z",
@@ -3057,7 +3056,7 @@
     },
     "jido": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.242Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:09:05.950Z",
@@ -3071,7 +3070,7 @@
     },
     "jinjo": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.242Z",
+      "at": "2026-12-26T12:51:51.117Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T07:02:35.404Z",
@@ -3085,7 +3084,7 @@
     },
     "joen": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.243Z",
+      "at": "2026-12-26T12:51:51.118Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T07:02:47.566Z",
@@ -3099,7 +3098,7 @@
     },
     "jungwoo": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.243Z",
+      "at": "2026-12-26T12:51:51.118Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:09:41.847Z",
@@ -3113,7 +3112,7 @@
     },
     "junjin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.243Z",
+      "at": "2026-12-26T12:51:51.118Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T07:03:08.405Z",
@@ -3127,7 +3126,7 @@
     },
     "kzm": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.243Z",
+      "at": "2026-12-26T12:51:51.118Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T07:03:20.273Z",
@@ -3141,7 +3140,7 @@
     },
     "light": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.244Z",
+      "at": "2026-12-26T12:51:51.118Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:03:32.617Z",
@@ -3155,7 +3154,7 @@
     },
     "linkus": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.244Z",
+      "at": "2026-12-26T12:51:51.118Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:03:44.426Z",
@@ -3169,7 +3168,7 @@
     },
     "lucky7": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.248Z",
+      "at": "2026-12-26T12:51:51.119Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:03:56.556Z",
@@ -3183,7 +3182,7 @@
     },
     "manaru": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.248Z",
+      "at": "2026-12-26T12:51:51.119Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 30,
       "keptFrom": "2026-12-10T07:04:08.299Z",
@@ -3197,7 +3196,7 @@
     },
     "marinestar": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.250Z",
+      "at": "2026-12-26T12:51:51.123Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T07:04:47.889Z",
@@ -3211,7 +3210,7 @@
     },
     "mobok": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.251Z",
+      "at": "2026-12-26T12:51:51.124Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:11:40.461Z",
@@ -3225,7 +3224,7 @@
     },
     "mobum": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.251Z",
+      "at": "2026-12-26T12:51:51.124Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:05:06.732Z",
@@ -3239,7 +3238,7 @@
     },
     "neweocheongdo": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.251Z",
+      "at": "2026-12-26T12:51:51.124Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:05:18.614Z",
@@ -3253,7 +3252,7 @@
     },
     "newsj": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.252Z",
+      "at": "2026-12-26T12:51:51.124Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:05:31.313Z",
@@ -3267,7 +3266,7 @@
     },
     "nixx": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.252Z",
+      "at": "2026-12-26T12:51:51.124Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:05:42.796Z",
@@ -3281,7 +3280,7 @@
     },
     "no1": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.252Z",
+      "at": "2026-12-26T12:51:51.125Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 10,
       "keptFrom": "2026-12-10T07:05:54.660Z",
@@ -3295,7 +3294,7 @@
     },
     "noblesse": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.253Z",
+      "at": "2026-12-26T12:51:51.125Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:06:07.085Z",
@@ -3309,7 +3308,7 @@
     },
     "oasis": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.253Z",
+      "at": "2026-12-26T12:51:51.125Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:06:18.863Z",
@@ -3323,7 +3322,7 @@
     },
     "obok": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.254Z",
+      "at": "2026-12-26T12:51:51.125Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T07:06:30.883Z",
@@ -3337,7 +3336,7 @@
     },
     "ochbada": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.254Z",
+      "at": "2026-12-26T12:51:51.125Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:13:28.900Z",
@@ -3351,7 +3350,7 @@
     },
     "orange": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.254Z",
+      "at": "2026-12-26T12:51:51.125Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:46:19.429Z",
@@ -3365,7 +3364,7 @@
     },
     "plaza": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.254Z",
+      "at": "2026-12-26T12:51:51.126Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 16,
       "keptFrom": "2026-12-10T06:46:31.171Z",
@@ -3379,7 +3378,7 @@
     },
     "plus": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.255Z",
+      "at": "2026-12-26T12:51:51.126Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 11,
       "keptFrom": "2026-12-10T06:46:43.389Z",
@@ -3393,7 +3392,7 @@
     },
     "pthbest": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.256Z",
+      "at": "2026-12-26T12:51:51.126Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:46:55.245Z",
@@ -3407,7 +3406,7 @@
     },
     "redpearl": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.256Z",
+      "at": "2026-12-26T12:51:51.127Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:47:07.347Z",
@@ -3421,7 +3420,7 @@
     },
     "secretbus": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.257Z",
+      "at": "2026-12-26T12:51:51.127Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 17,
       "keptFrom": "2026-12-10T06:47:19.459Z",
@@ -3435,7 +3434,7 @@
     },
     "seohae2": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.258Z",
+      "at": "2026-12-26T12:51:51.127Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 15,
       "keptFrom": "2026-12-10T06:47:31.549Z",
@@ -3449,7 +3448,7 @@
     },
     "sindo": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.258Z",
+      "at": "2026-12-26T12:51:51.128Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T06:47:43.467Z",
@@ -3463,7 +3462,7 @@
     },
     "sinil": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.259Z",
+      "at": "2026-12-26T12:51:51.128Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:47:55.243Z",
@@ -3477,7 +3476,7 @@
     },
     "sinjindo": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.259Z",
+      "at": "2026-12-26T12:51:51.128Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 30,
       "keptFrom": "2026-12-10T06:48:07.233Z",
@@ -3491,7 +3490,7 @@
     },
     "sjdsamsung": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.261Z",
+      "at": "2026-12-26T12:51:51.129Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T06:48:19.267Z",
@@ -3505,7 +3504,7 @@
     },
     "soosung": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.261Z",
+      "at": "2026-12-26T12:51:51.129Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:48:31.247Z",
@@ -3519,7 +3518,7 @@
     },
     "sooyoungho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.261Z",
+      "at": "2026-12-26T12:51:51.129Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 5,
       "keptFrom": "2026-12-10T06:48:43.426Z",
@@ -3533,7 +3532,7 @@
     },
     "spdman7": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.262Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:48:55.239Z",
@@ -3547,7 +3546,7 @@
     },
     "starfishing": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.262Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:49:07.736Z",
@@ -3561,7 +3560,7 @@
     },
     "start": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.262Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:49:19.578Z",
@@ -3575,7 +3574,7 @@
     },
     "subok": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.262Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:49:31.548Z",
@@ -3589,7 +3588,7 @@
     },
     "sungho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.262Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 18,
       "keptFrom": "2026-12-10T06:49:43.375Z",
@@ -3603,7 +3602,7 @@
     },
     "sunny": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.263Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-09-17T18:22:40.945Z",
@@ -3617,7 +3616,7 @@
     },
     "susung": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.263Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:50:04.572Z",
@@ -3631,7 +3630,7 @@
     },
     "venus": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:50:16.310Z",
@@ -3645,7 +3644,7 @@
     },
     "vip": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.130Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 5,
       "keptFrom": "2026-12-10T06:50:28.446Z",
@@ -3659,7 +3658,7 @@
     },
     "winner": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 8,
       "keptFrom": "2026-12-10T06:50:40.494Z",
@@ -3673,7 +3672,7 @@
     },
     "worldfishing": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-12-10T06:50:53.261Z",
@@ -3687,7 +3686,7 @@
     },
     "wsd": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:18:29.012Z",
@@ -3701,7 +3700,7 @@
     },
     "wsdhaesin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:18:40.082Z",
@@ -3715,7 +3714,7 @@
     },
     "yaho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.264Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:51:22.598Z",
@@ -3729,7 +3728,7 @@
     },
     "yamujin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.265Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 12,
       "keptFrom": "2026-12-10T06:51:34.487Z",
@@ -3743,7 +3742,7 @@
     },
     "yayaho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.265Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:51:46.450Z",
@@ -3757,7 +3756,7 @@
     },
     "xnk1x87k": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.266Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:51:59.096Z",
@@ -3771,7 +3770,7 @@
     },
     "yd1": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.266Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 0,
       "keptFrom": "2026-10-28T23:19:36.518Z",
@@ -3785,7 +3784,7 @@
     },
     "yejin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.266Z",
+      "at": "2026-12-26T12:51:51.131Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 5,
       "keptFrom": "2026-12-10T06:52:16.276Z",
@@ -3799,7 +3798,7 @@
     },
     "yjin": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.266Z",
+      "at": "2026-12-26T12:51:51.132Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:52:28.114Z",
@@ -3813,7 +3812,7 @@
     },
     "yjong": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.267Z",
+      "at": "2026-12-26T12:51:51.132Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:52:40.140Z",
@@ -3827,7 +3826,7 @@
     },
     "yongsa": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.267Z",
+      "at": "2026-12-26T12:51:51.132Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 11,
       "keptFrom": "2026-12-10T06:52:52.162Z",
@@ -3841,7 +3840,7 @@
     },
     "ysho": {
       "ok": false,
-      "at": "2026-12-26T05:40:49.268Z",
+      "at": "2026-12-26T12:51:51.133Z",
       "error": "더피싱에서 3곳 연속 timeout — 이번 수집 보류",
       "count": 6,
       "keptFrom": "2026-12-10T06:53:04.425Z",
@@ -3866,8 +3865,8 @@
       "lat": 36.41,
       "lng": 126.5,
       "approx": true,
-      "trips": 424,
-      "open": 245
+      "trips": 423,
+      "open": 244
     },
     "충남 태안 당암포구": {
       "lat": 36.6207,
@@ -3943,7 +3942,7 @@
       "lat": 36.51,
       "lng": 126.33,
       "approx": true,
-      "trips": 155,
+      "trips": 154,
       "open": 148
     },
     "충남 태안 영목항": {
@@ -3988,34 +3987,6 @@
       "trips": 224,
       "open": 127
     },
-    "경남 통영 마동(척포)방파제": {
-      "lat": 34.7655,
-      "lng": 128.4218,
-      "approx": true,
-      "trips": 65,
-      "open": 65
-    },
-    "제주 제주시 도두항": {
-      "lat": 33.51,
-      "lng": 126.46,
-      "approx": true,
-      "trips": 69,
-      "open": 66
-    },
-    "경남 사천 팔포항": {
-      "lat": 34.9282,
-      "lng": 128.0785,
-      "approx": true,
-      "trips": 54,
-      "open": 51
-    },
-    "전북 군산 비응항": {
-      "lat": 35.9403,
-      "lng": 126.5343,
-      "approx": true,
-      "trips": 1057,
-      "open": 1001
-    },
     "전남 여수 국동항": {
       "lat": 34.7258,
       "lng": 127.7143,
@@ -4029,6 +4000,13 @@
       "approx": true,
       "trips": 273,
       "open": 233
+    },
+    "전북 군산 비응항": {
+      "lat": 35.9403,
+      "lng": 126.5343,
+      "approx": true,
+      "trips": 1054,
+      "open": 1000
     },
     "충남 태안 대야도항": {
       "lat": 36.57,
@@ -4156,6 +4134,13 @@
       "trips": 187,
       "open": 174
     },
+    "경남 사천 팔포항": {
+      "lat": 34.9282,
+      "lng": 128.0785,
+      "approx": true,
+      "trips": 53,
+      "open": 50
+    },
     "제주 서귀포 모슬포항": {
       "lat": 33.21,
       "lng": 126.25,
@@ -4204,6 +4189,20 @@
       "approx": true,
       "trips": 36,
       "open": 35
+    },
+    "경남 통영 마동(척포)방파제": {
+      "lat": 34.7655,
+      "lng": 128.4218,
+      "approx": true,
+      "trips": 64,
+      "open": 64
+    },
+    "제주 제주시 도두항": {
+      "lat": 33.51,
+      "lng": 126.46,
+      "approx": true,
+      "trips": 68,
+      "open": 65
     },
     "인천 동구 만석부두": {
       "lat": 37.48,
@@ -6648,195 +6647,6 @@
       "urlDated": true
     },
     {
-      "siteId": "macgyver",
-      "siteName": "영목항 맥가이버호",
-      "boat": "악바리호",
-      "port": "충남 태안 구매항",
-      "phone": "010-9115-3545",
-      "date": "2026-12-26",
-      "departAt": "16:00",
-      "meetingAt": "16:00",
-      "returnAt": null,
-      "session": "오후",
-      "hours": null,
-      "species": null,
-      "tide": "9물",
-      "status": "closed",
-      "statusText": "악바리호 대기하기 어종 : 기타 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 60명 예약/60명",
-      "seatsLeft": 0,
-      "seatsTotal": 60,
-      "price": null,
-      "url": "https://macgyver.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "healingho",
-      "siteName": "힐링호",
-      "boat": "힐링호",
-      "port": "경남 통영 마동(척포)방파제",
-      "phone": "010-4906-5444",
-      "date": "2026-12-26",
-      "departAt": "16:00",
-      "meetingAt": "16:00",
-      "returnAt": null,
-      "session": "오후",
-      "hours": null,
-      "species": "볼락",
-      "tide": "10물",
-      "status": "open",
-      "statusText": "척포 힐링호 바로예약 어종 : 볼락 / 루어,선상,캐스팅 운항시간 : 16:00 ~ 24:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리10명",
-      "seatsLeft": 10,
-      "seatsTotal": 10,
-      "price": null,
-      "url": "https://healingho.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "galchiho",
-      "siteName": "갈치호",
-      "boat": "갈치호",
-      "port": "제주 제주시 도두항",
-      "phone": "010-8417-8255",
-      "date": "2026-12-26",
-      "departAt": "17:00",
-      "meetingAt": "17:00",
-      "returnAt": "05:00",
-      "session": "종일",
-      "hours": 12,
-      "species": "갈치",
-      "tide": "10물",
-      "status": "open",
-      "statusText": "갈치호 바로예약 운항시간 : 17:00 ~ 05:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/3명",
-      "seatsLeft": 9,
-      "seatsTotal": 12,
-      "price": null,
-      "url": "https://galchiho.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "doublek",
-      "siteName": "1호",
-      "boat": "1호",
-      "port": "경남 사천 팔포항",
-      "phone": "010-4455-6222",
-      "date": "2026-12-26",
-      "departAt": "18:00",
-      "returnAt": "00:00",
-      "session": "야간",
-      "hours": 6,
-      "species": "문어",
-      "tide": "10물",
-      "status": "open",
-      "statusText": "2026년 12월 26일, 토요일, 10물 (야간)문어 오후6시~밤12시 1호(10톤)또는2,3호(5톤) 예약하기 낚시종류 오후/야간 돌문어",
-      "seatsLeft": 31,
-      "seatsTotal": 31,
-      "price": null,
-      "url": "https://doublek.thefishing.kr/index.php?mid=bk&year=2026&month=12&day=26",
-      "urlDated": true
-    },
-    {
-      "siteId": "redpulsegs",
-      "siteName": "뉴미라클호",
-      "boat": "뉴미라클호",
-      "port": "전북 군산 비응항",
-      "phone": "063-471-0070",
-      "date": "2026-12-26",
-      "departAt": "18:00",
-      "meetingAt": "18:00",
-      "returnAt": "02:00",
-      "session": "야간",
-      "hours": 8,
-      "species": "우럭",
-      "tide": "9물",
-      "status": "closed",
-      "statusText": "뉴미라클호 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 점검일",
-      "seatsLeft": null,
-      "seatsTotal": null,
-      "price": null,
-      "url": "https://redpulsegs.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "urbis",
-      "siteName": "어비스호",
-      "boat": "김대영호",
-      "port": null,
-      "phone": "010-2835-8683",
-      "date": "2026-12-26",
-      "departAt": "18:00",
-      "meetingAt": "18:00",
-      "returnAt": "01:00",
-      "session": "야간",
-      "hours": 7,
-      "species": "우럭",
-      "tide": "9물",
-      "status": "open",
-      "statusText": "김대영호 바로예약 어종 : 우럭 운항시간 : 18:00 ~ 01:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
-      "price": null,
-      "url": "https://urbis.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "thales",
-      "siteName": "탈레스호",
-      "boat": "탈레스호",
-      "port": null,
-      "phone": "010-4690-4850",
-      "date": "2026-12-26",
-      "departAt": "18:00",
-      "meetingAt": "18:00",
-      "returnAt": "01:00",
-      "session": "야간",
-      "hours": 7,
-      "species": null,
-      "tide": "10물",
-      "status": "open",
-      "statusText": "탈레스호 (일정-2) 바로예약 어종 : 낙지 / 루어,선상 운항시간 : 18:00 ~ 01:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명",
-      "seatsLeft": 15,
-      "seatsTotal": 16,
-      "price": null,
-      "url": "https://thales.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "smgfishing",
-      "siteName": "행복호",
-      "boat": "이배다호",
-      "port": "전북 군산 비응항",
-      "phone": "010-8898-0611",
-      "date": "2026-12-26",
-      "departAt": "18:00",
-      "meetingAt": "18:00",
-      "returnAt": "02:00",
-      "session": "야간",
-      "hours": 8,
-      "species": "우럭",
-      "tide": "9물",
-      "status": "closed",
-      "statusText": "이배다호 어종 : 우럭 / 선상 운항시간 : 18:00 ~ 02:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 점검일",
-      "seatsLeft": null,
-      "seatsTotal": null,
-      "price": null,
-      "url": "https://smgfishing.sunsang24.com/ship/schedule_fleet/202612"
-    },
-    {
-      "siteId": "eugeneho",
-      "siteName": "오천항 유진호",
-      "boat": "유진호",
-      "port": "충남 보령 오천항",
-      "phone": "010-4849-5072",
-      "date": "2026-12-26",
-      "departAt": "20:00",
-      "returnAt": null,
-      "session": "야간",
-      "hours": null,
-      "species": "광어",
-      "tide": "9물",
-      "status": "open",
-      "statusText": "유진호(EUGENE)",
-      "seatsLeft": 20,
-      "seatsTotal": 20,
-      "price": null,
-      "url": "https://www.eugeneho.kr/m/index.php?mid=bk&year=2026&month=12&day=26",
-      "urlDated": true
-    },
-    {
       "siteId": "52fish",
       "siteName": "52fish",
       "boat": "52fish",
@@ -7444,26 +7254,6 @@
       "price": null,
       "url": "https://plaza.thefishing.kr/index.php?mid=bk&year=2026&month=12&day=27",
       "urlDated": true
-    },
-    {
-      "siteId": "ksnaksi",
-      "siteName": "리더호",
-      "boat": "리더호",
-      "port": "전북 군산 비응항",
-      "phone": null,
-      "date": "2026-12-27",
-      "departAt": null,
-      "returnAt": null,
-      "session": null,
-      "hours": null,
-      "species": "광어·우럭·열기",
-      "tide": "10물",
-      "status": "open",
-      "statusText": "리더호 바로예약 어종 : 광어,우럭,노래미,황열기 / 생미끼,선상,어초,침선 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/7명",
-      "seatsLeft": 13,
-      "seatsTotal": 20,
-      "price": null,
-      "url": "https://ksnaksi.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
       "siteId": "linkus",
@@ -10917,8 +10707,8 @@
       "species": "광어·우럭·농어",
       "tide": "10물",
       "status": "open",
-      "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 생미끼,생미끼 외수질 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
-      "seatsLeft": 19,
+      "statusText": "킹스타호 바로예약 어종 : 광어,우럭,농어 / 생미끼,생미끼 외수질 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
       "seatsTotal": 20,
       "price": null,
       "url": "https://kingstar.sunsang24.com/ship/schedule_fleet/202612"
@@ -11135,6 +10925,27 @@
       "url": "https://art.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
+      "siteId": "badalove",
+      "siteName": "바다사랑호",
+      "boat": "바다사랑호",
+      "port": "충남 태안 마검포항",
+      "phone": "010-3459-4086",
+      "date": "2026-12-27",
+      "departAt": "05:30",
+      "meetingAt": "05:30",
+      "returnAt": "15:00",
+      "session": "종일",
+      "hours": 9.5,
+      "species": null,
+      "tide": "10물",
+      "status": "open",
+      "statusText": "바다사랑호 바로예약 어종 : 낙지 운항시간 : 05:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
+      "seatsLeft": 20,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202612"
+    },
+    {
       "siteId": "badasarang",
       "siteName": "바다사랑호",
       "boat": "바다사랑호",
@@ -11156,27 +10967,6 @@
       "price": null,
       "url": "https://badasarang.thefishing.kr/index.php?mid=bk&year=2026&month=12&day=27",
       "urlDated": true
-    },
-    {
-      "siteId": "badalove",
-      "siteName": "바다사랑호",
-      "boat": "바다사랑호",
-      "port": "충남 태안 마검포항",
-      "phone": "010-3459-4086",
-      "date": "2026-12-27",
-      "departAt": "05:30",
-      "meetingAt": "05:30",
-      "returnAt": "15:00",
-      "session": "종일",
-      "hours": 9.5,
-      "species": null,
-      "tide": "10물",
-      "status": "open",
-      "statusText": "바다사랑호 바로예약 어종 : 낙지 운항시간 : 05:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": 20,
-      "price": null,
-      "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
       "siteId": "parkpro",
@@ -34556,6 +34346,27 @@
       "url": "https://art.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
+      "siteId": "badalove",
+      "siteName": "바다사랑호",
+      "boat": "바다사랑호",
+      "port": "충남 태안 마검포항",
+      "phone": "010-3459-4086",
+      "date": "2026-12-30",
+      "departAt": "05:30",
+      "meetingAt": "05:30",
+      "returnAt": "15:00",
+      "session": "종일",
+      "hours": 9.5,
+      "species": null,
+      "tide": "13물",
+      "status": "open",
+      "statusText": "바다사랑호 바로예약 어종 : 낙지 운항시간 : 05:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
+      "seatsLeft": 20,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202612"
+    },
+    {
       "siteId": "badasarang",
       "siteName": "바다사랑호",
       "boat": "바다사랑호",
@@ -34577,27 +34388,6 @@
       "price": null,
       "url": "https://badasarang.thefishing.kr/index.php?mid=bk&year=2026&month=12&day=30",
       "urlDated": true
-    },
-    {
-      "siteId": "badalove",
-      "siteName": "바다사랑호",
-      "boat": "바다사랑호",
-      "port": "충남 태안 마검포항",
-      "phone": "010-3459-4086",
-      "date": "2026-12-30",
-      "departAt": "05:30",
-      "meetingAt": "05:30",
-      "returnAt": "15:00",
-      "session": "종일",
-      "hours": 9.5,
-      "species": null,
-      "tide": "13물",
-      "status": "open",
-      "statusText": "바다사랑호 바로예약 어종 : 낙지 운항시간 : 05:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": 20,
-      "price": null,
-      "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
       "siteId": "parkpro",
@@ -42173,6 +41963,27 @@
       "url": "https://art.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
+      "siteId": "badalove",
+      "siteName": "바다사랑호",
+      "boat": "바다사랑호",
+      "port": "충남 태안 마검포항",
+      "phone": "010-3459-4086",
+      "date": "2026-12-31",
+      "departAt": "05:30",
+      "meetingAt": "05:30",
+      "returnAt": "15:00",
+      "session": "종일",
+      "hours": 9.5,
+      "species": null,
+      "tide": "조금",
+      "status": "open",
+      "statusText": "바다사랑호 바로예약 어종 : 낙지 운항시간 : 05:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
+      "seatsLeft": 20,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202612"
+    },
+    {
       "siteId": "badasarang",
       "siteName": "바다사랑호",
       "boat": "바다사랑호",
@@ -42194,27 +42005,6 @@
       "price": null,
       "url": "https://badasarang.thefishing.kr/index.php?mid=bk&year=2026&month=12&day=31",
       "urlDated": true
-    },
-    {
-      "siteId": "badalove",
-      "siteName": "바다사랑호",
-      "boat": "바다사랑호",
-      "port": "충남 태안 마검포항",
-      "phone": "010-3459-4086",
-      "date": "2026-12-31",
-      "departAt": "05:30",
-      "meetingAt": "05:30",
-      "returnAt": "15:00",
-      "session": "종일",
-      "hours": 9.5,
-      "species": null,
-      "tide": "조금",
-      "status": "open",
-      "statusText": "바다사랑호 바로예약 어종 : 낙지 운항시간 : 05:30 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": 20,
-      "price": null,
-      "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202612"
     },
     {
       "siteId": "parkpro",
@@ -53903,8 +53693,8 @@
       "species": "광어·우럭·열기",
       "tide": "2물",
       "status": "open",
-      "statusText": "강남호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,선상,어초,침선 운항시간 : 04:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/11명",
-      "seatsLeft": 9,
+      "statusText": "강남호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,선상,어초,침선 운항시간 : 04:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리6명예약/14명",
+      "seatsLeft": 6,
       "seatsTotal": 20,
       "price": null,
       "url": "https://kangnam.sunsang24.com/ship/schedule_fleet/202701"
