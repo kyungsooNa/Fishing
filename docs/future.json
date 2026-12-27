@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:20:03.221Z",
+  "generatedAt": "2026-12-27T19:21:28.068Z",
   "horizonDays": 90,
   "cursors": {
     "7": 63,
@@ -206,14 +206,14 @@
     "jeilfishing": 63,
     "jejutv": 63,
     "jh": 22,
-    "jinpro": 22,
-    "jjanggu": 64,
-    "juliana": 22,
-    "jungwonho": 22,
-    "kangnam": 22,
-    "keoyang": 22,
-    "kingstar": 22,
-    "kingstarho": 22,
+    "jinpro": 63,
+    "jjanggu": 22,
+    "juliana": 63,
+    "jungwonho": 63,
+    "kangnam": 63,
+    "keoyang": 63,
+    "kingstar": 63,
+    "kingstarho": 63,
     "ksnaksi": 22,
     "ktg": 22,
     "lucy": 64,
@@ -723,7 +723,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -765,7 +765,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4041,7 +4041,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -4062,7 +4062,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -7233,7 +7233,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10505,8 +10505,8 @@
       "species": "참돔",
       "tide": "7물",
       "status": "open",
-      "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
-      "seatsLeft": 18,
+      "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/3명",
+      "seatsLeft": 15,
       "seatsTotal": 18,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
@@ -10528,7 +10528,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13842,8 +13842,8 @@
       "species": "참돔",
       "tide": "8물",
       "status": "open",
-      "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 20:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/5명",
-      "seatsLeft": 13,
+      "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 20:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리11명예약/7명",
+      "seatsLeft": 11,
       "seatsTotal": 18,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
@@ -17074,7 +17074,7 @@
       "status": "closed",
       "statusText": "진프로 3호 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 20:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 18명",
       "seatsLeft": 0,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20203,7 +20203,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -20224,7 +20224,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23290,7 +23290,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -23311,7 +23311,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26356,7 +26356,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26377,7 +26377,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29190,7 +29190,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29211,7 +29211,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32065,7 +32065,7 @@
       "status": "open",
       "statusText": "진프로 3호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -32107,7 +32107,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -35122,9 +35122,9 @@
       "hours": 15,
       "species": "참돔",
       "tide": "조금",
-      "status": "open",
-      "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/13명",
-      "seatsLeft": 5,
+      "status": "few",
+      "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리1명예약/17명",
+      "seatsLeft": 1,
       "seatsTotal": 18,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
@@ -38022,7 +38022,7 @@
       "status": "closed",
       "statusText": "진프로 3호 어종 : 참돔 / 타이라바 운항시간 : 03:30 ~ 20:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 예약마감 18명",
       "seatsLeft": 0,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -38064,7 +38064,7 @@
       "status": "open",
       "statusText": "진프로 1호 바로예약 어종 : 참돔 / 타이라바 운항시간 : 04:00 ~ 19:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://jinpro.sunsang24.com/ship/schedule_fleet/202701"
     },
