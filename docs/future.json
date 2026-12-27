@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:17:21.353Z",
+  "generatedAt": "2026-12-27T01:18:50.613Z",
   "horizonDays": 90,
   "cursors": {
     "7": 64,
@@ -139,11 +139,11 @@
     "eungabi": 64,
     "ocpro": 64,
     "supernova": 22,
-    "goldenbaek": 22,
+    "goldenbaek": 64,
     "blueocean2": 69,
-    "daehan": 22,
-    "nature": 22,
-    "bj": 22,
+    "daehan": 64,
+    "nature": 64,
+    "bj": 64,
     "dongmun": 22,
     "2018miracle": 22,
     "ace": 64,
