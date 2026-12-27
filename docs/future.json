@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:53:22.662Z",
+  "generatedAt": "2026-12-27T22:55:01.888Z",
   "horizonDays": 90,
   "cursors": {
     "7": 63,
@@ -237,14 +237,14 @@
     "pacific": 63,
     "parkpro": 63,
     "pigho": 22,
-    "poseidon": 22,
+    "poseidon": 63,
     "princeho": 22,
-    "pro": 22,
+    "pro": 63,
     "redfox": 69,
-    "redpulsegs": 64,
-    "richard": 22,
-    "rise": 22,
-    "rkclgh": 22,
+    "redpulsegs": 22,
+    "richard": 63,
+    "rise": 63,
+    "rkclgh": 63,
     "rosemary": 22,
     "samdeok": 22,
     "seamanho": 86,
@@ -41381,7 +41381,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -42913,7 +42913,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -44466,7 +44466,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -45978,7 +45978,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -47511,7 +47511,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -49086,7 +49086,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -50598,7 +50598,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -52110,7 +52110,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -53601,7 +53601,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -55050,7 +55050,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -56499,7 +56499,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -58473,7 +58473,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -60531,7 +60531,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -62671,7 +62671,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -64771,7 +64771,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -66887,7 +66887,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -68921,7 +68921,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -70830,7 +70830,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -73013,7 +73013,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -75273,9 +75273,9 @@
       "species": "광어·우럭·열기",
       "tide": "5물",
       "status": "open",
-      "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -77600,7 +77600,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -79763,7 +79763,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -81779,7 +81779,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -83858,7 +83858,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -85915,7 +85915,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -87425,7 +87425,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -89119,7 +89119,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -90817,7 +90817,7 @@
       "status": "open",
       "statusText": "에르메스호 바로예약 어종 : 광어,우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202702"
     },
