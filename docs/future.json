@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:35:12.351Z",
+  "generatedAt": "2026-12-28T02:36:34.382Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -183,12 +183,12 @@
     "gdcompany": 22,
     "genieyonghan": 22,
     "giant": 22,
-    "goaraho": 63,
-    "gonghyeonjin": 63,
-    "gosu": 63,
-    "gsseven": 63,
-    "gudiho": 22,
-    "gukbo": 22,
+    "goaraho": 22,
+    "gonghyeonjin": 22,
+    "gosu": 22,
+    "gsseven": 22,
+    "gudiho": 63,
+    "gukbo": 63,
     "gull": 63,
     "gundam": 63,
     "gunsannaksi": 63,
@@ -263,7 +263,7 @@
     "napoliho": 71,
     "bumblebee": 71,
     "eagleho": 64,
-    "goldatsr": 22
+    "goldatsr": 63
   },
   "trips": [
     {
