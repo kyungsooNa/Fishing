@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:01:24.302Z",
+  "generatedAt": "2026-12-29T19:02:48.535Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -226,14 +226,14 @@
     "mfish": 22,
     "miracle": 22,
     "muldori": 22,
-    "nara": 22,
-    "newhanlyo": 62,
+    "nara": 61,
+    "newhanlyo": 22,
     "newsky": 22,
-    "newtaejinho": 62,
-    "ninedragon": 62,
-    "np": 62,
+    "newtaejinho": 22,
+    "ninedragon": 22,
+    "np": 22,
     "nurifish": 22,
-    "orion": 62,
+    "orion": 22,
     "pacific": 62,
     "parkpro": 62,
     "pigho": 22,
@@ -3034,7 +3034,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6391,7 +6391,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9811,7 +9811,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13083,7 +13083,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16212,7 +16212,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19320,7 +19320,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22449,7 +22449,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25346,7 +25346,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28326,7 +28326,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31427,7 +31427,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34408,7 +34408,7 @@
       "status": "open",
       "statusText": "뉴피닉스호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 12:00 ~ 08:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 20,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://np.sunsang24.com/ship/schedule_fleet/202701"
     },
