@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:03:13.039Z",
+  "generatedAt": "2026-12-30T21:04:37.848Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -218,13 +218,13 @@
     "ktg": 22,
     "lucy": 60,
     "lukina": 61,
-    "luna": 61,
-    "macgyver": 61,
-    "madoross": 61,
-    "manmul": 61,
-    "marineho": 61,
-    "mfish": 61,
-    "miracle": 61,
+    "luna": 22,
+    "macgyver": 22,
+    "madoross": 22,
+    "manmul": 22,
+    "marineho": 22,
+    "mfish": 22,
+    "miracle": 22,
     "muldori": 61,
     "nara": 22,
     "newhanlyo": 61,
@@ -3450,7 +3450,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6891,7 +6891,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10184,7 +10184,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13334,7 +13334,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16463,7 +16463,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19613,7 +19613,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22531,7 +22531,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25532,7 +25532,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28654,7 +28654,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -31656,7 +31656,7 @@
       "status": "open",
       "statusText": "VIP만물호 바로예약 어종 : 갈치 / 생미끼 운항시간 : 13:30 ~ 04:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명",
       "seatsLeft": 16,
-      "seatsTotal": 17,
+      "seatsTotal": 16,
       "price": null,
       "url": "https://manmul.sunsang24.com/ship/schedule_fleet/202701"
     },
