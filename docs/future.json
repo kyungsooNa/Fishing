@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:18:04.403Z",
+  "generatedAt": "2026-12-30T00:20:11.233Z",
   "horizonDays": 90,
   "cursors": {
     "7": 61,
@@ -147,14 +147,14 @@
     "dongmun": 22,
     "2018miracle": 22,
     "ace": 61,
-    "alice": 62,
-    "aqua": 62,
-    "arakhaeng": 62,
+    "alice": 22,
+    "aqua": 22,
+    "arakhaeng": 22,
     "arirang": 22,
-    "art": 62,
-    "asiaho": 62,
-    "badalove": 62,
-    "baekya": 62,
+    "art": 22,
+    "asiaho": 22,
+    "badalove": 22,
+    "baekya": 22,
     "bigboss24": 62,
     "bluefc": 62,
     "boas": 22,
@@ -1963,7 +1963,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5320,7 +5320,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -8782,7 +8782,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12033,7 +12033,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15120,7 +15120,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -18228,7 +18228,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -21336,7 +21336,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -24254,7 +24254,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -27213,7 +27213,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -30293,7 +30293,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -33274,7 +33274,7 @@
       "status": "open",
       "statusText": "팀메리호 바로예약 어종 : 낙지 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://badalove.sunsang24.com/ship/schedule_fleet/202701"
     },
