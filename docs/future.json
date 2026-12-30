@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:48:59.727Z",
+  "generatedAt": "2026-12-30T14:39:39.363Z",
   "horizonDays": 90,
   "cursors": {
     "7": 61,
@@ -241,14 +241,14 @@
     "princeho": 22,
     "pro": 61,
     "redfox": 69,
-    "redpulsegs": 61,
-    "richard": 22,
-    "rise": 22,
-    "rkclgh": 22,
-    "rosemary": 22,
-    "samdeok": 22,
+    "redpulsegs": 22,
+    "richard": 61,
+    "rise": 61,
+    "rkclgh": 61,
+    "rosemary": 61,
+    "samdeok": 61,
     "seamanho": 86,
-    "seo": 22,
+    "seo": 61,
     "seongyeon": 22,
     "sharkmarine": 22,
     "ship": 22,
@@ -2614,7 +2614,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -5992,7 +5992,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -9433,7 +9433,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12726,7 +12726,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15855,7 +15855,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -18984,7 +18984,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22155,7 +22155,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25073,7 +25073,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -28074,7 +28074,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29178,8 +29178,8 @@
       "species": "우럭·열기",
       "tide": "조금",
       "status": "open",
-      "statusText": "뚱스호 바로예약 어종 : 우럭,열기 운항시간 : 04:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/11명",
-      "seatsLeft": 9,
+      "statusText": "뚱스호 바로예약 어종 : 우럭,열기 운항시간 : 04:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리8명예약/12명",
+      "seatsLeft": 8,
       "seatsTotal": 20,
       "price": null,
       "url": "https://seo.sunsang24.com/ship/schedule_fleet/202701"
@@ -31175,7 +31175,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -34177,7 +34177,7 @@
       "status": "open",
       "statusText": "삼덕레저호 바로예약 어종 : 열기,볼락 / 생미끼 외수질 운항시간 : 07:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리17명",
       "seatsLeft": 17,
-      "seatsTotal": 17,
+      "seatsTotal": null,
       "price": null,
       "url": "https://samdeok.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -54206,8 +54206,8 @@
       "species": "우럭·열기",
       "tide": "13물",
       "status": "open",
-      "statusText": "뚱스호 바로예약 어종 : 우럭,열기 운항시간 : 04:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
-      "seatsLeft": 14,
+      "statusText": "뚱스호 바로예약 어종 : 우럭,열기 운항시간 : 04:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리13명예약/7명",
+      "seatsLeft": 13,
       "seatsTotal": 20,
       "price": null,
       "url": "https://seo.sunsang24.com/ship/schedule_fleet/202702"
