@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:58:31.914Z",
+  "generatedAt": "2026-12-30T21:00:22.054Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -195,12 +195,12 @@
     "gyeongjuho": 22,
     "haemaho": 22,
     "hanareum": 22,
-    "hanbada": 61,
-    "harmony": 22,
-    "healingho": 22,
-    "heeyoung": 22,
-    "hunterfishing": 22,
-    "jangbogo": 61,
+    "hanbada": 22,
+    "harmony": 60,
+    "healingho": 60,
+    "heeyoung": 60,
+    "hunterfishing": 60,
+    "jangbogo": 22,
     "jangbogofishing": 22,
     "janggofish": 22,
     "jeilfishing": 61,
@@ -9701,7 +9701,7 @@
       "status": "open",
       "statusText": "하모니호 바로예약 어종 : 참돔 / 루어,타이라바 운항시간 : 07:00 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://harmony.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -12851,7 +12851,7 @@
       "status": "open",
       "statusText": "하모니호 바로예약 어종 : 참돔 / 루어,타이라바 운항시간 : 07:00 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://harmony.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -15980,7 +15980,7 @@
       "status": "open",
       "statusText": "하모니호 바로예약 어종 : 참돔 / 루어,타이라바 운항시간 : 07:00 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://harmony.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19130,7 +19130,7 @@
       "status": "open",
       "statusText": "하모니호 바로예약 어종 : 참돔 / 루어,타이라바 운항시간 : 07:00 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://harmony.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22048,7 +22048,7 @@
       "status": "open",
       "statusText": "하모니호 바로예약 어종 : 참돔 / 루어,타이라바 운항시간 : 07:00 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://harmony.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25049,7 +25049,7 @@
       "status": "open",
       "statusText": "하모니호 바로예약 어종 : 참돔 / 루어,타이라바 운항시간 : 07:00 ~ 15:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": 18,
+      "seatsTotal": 19,
       "price": null,
       "url": "https://harmony.sunsang24.com/ship/schedule_fleet/202701"
     },
