@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:35:48.161Z",
+  "generatedAt": "2026-12-31T22:13:33.292Z",
   "horizonDays": 90,
   "cursors": {
     "7": 60,
@@ -145,13 +145,13 @@
     "nature": 59,
     "bj": 59,
     "dongmun": 22,
-    "2018miracle": 22,
-    "ace": 60,
-    "alice": 22,
-    "aqua": 22,
-    "arakhaeng": 22,
+    "2018miracle": 59,
+    "ace": 90,
+    "alice": 59,
+    "aqua": 59,
+    "arakhaeng": 59,
     "arirang": 22,
-    "art": 22,
+    "art": 59,
     "asiaho": 22,
     "badalove": 22,
     "baekya": 22,
@@ -3660,7 +3660,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -6953,7 +6953,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -10103,7 +10103,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -13232,7 +13232,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -16382,7 +16382,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -19300,7 +19300,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -22301,7 +22301,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25423,7 +25423,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -25509,6 +25509,26 @@
       "seatsTotal": 16,
       "price": null,
       "url": "https://ninedragon.sunsang24.com/ship/schedule_fleet/202701"
+    },
+    {
+      "siteId": "arakhaeng",
+      "siteName": "어락행호",
+      "boat": "어락행호",
+      "port": "전북 군산 비응항",
+      "phone": null,
+      "date": "2027-01-31",
+      "departAt": null,
+      "returnAt": null,
+      "session": null,
+      "hours": null,
+      "species": "우럭·열기",
+      "tide": "무시",
+      "status": "open",
+      "statusText": "어락행호 바로예약 어종 : 우럭,열기,노래미 / 똥침,선상,어초,침선 입금완료 입금전 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://arakhaeng.sunsang24.com/ship/schedule_fleet/202701"
     },
     {
       "siteId": "veteranfishing",
@@ -28425,7 +28445,7 @@
       "status": "open",
       "statusText": "아쿠아호 바로예약 어종 : 오징어 운항시간 : 15:00 ~ 07:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명",
       "seatsLeft": 18,
-      "seatsTotal": null,
+      "seatsTotal": 18,
       "price": null,
       "url": "https://aqua.sunsang24.com/ship/schedule_fleet/202701"
     },
