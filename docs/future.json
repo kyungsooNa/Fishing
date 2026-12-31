@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:58:39.463Z",
+  "generatedAt": "2026-12-31T01:27:50.370Z",
   "horizonDays": 90,
   "cursors": {
     "7": 22,
@@ -233,13 +233,13 @@
     "ninedragon": 22,
     "np": 22,
     "nurifish": 22,
-    "orion": 61,
-    "pacific": 61,
-    "parkpro": 61,
+    "orion": 22,
+    "pacific": 22,
+    "parkpro": 22,
     "pigho": 22,
-    "poseidon": 61,
+    "poseidon": 22,
     "princeho": 22,
-    "pro": 61,
+    "pro": 22,
     "redfox": 69,
     "redpulsegs": 22,
     "richard": 61,
@@ -5083,8 +5083,8 @@
       "species": "참돔",
       "tide": "8물",
       "status": "open",
-      "statusText": "거금 박프로호 바로예약 어종 : 참돔 / 선상,타이라바 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리4명예약/12명",
-      "seatsLeft": 4,
+      "statusText": "거금 박프로호 바로예약 어종 : 참돔 / 선상,타이라바 운항시간 : 05:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리7명예약/9명",
+      "seatsLeft": 7,
       "seatsTotal": 16,
       "price": null,
       "url": "https://parkpro.sunsang24.com/ship/schedule_fleet/202701"
@@ -23663,7 +23663,7 @@
       "status": "open",
       "statusText": "샤크호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -26764,7 +26764,7 @@
       "status": "open",
       "statusText": "샤크호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202701"
     },
@@ -29745,7 +29745,7 @@
       "status": "open",
       "statusText": "샤크호 바로예약 어종 : 광어,우럭,열기,노래미 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 17:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": 20,
+      "seatsTotal": null,
       "price": null,
       "url": "https://pro.sunsang24.com/ship/schedule_fleet/202701"
     },
