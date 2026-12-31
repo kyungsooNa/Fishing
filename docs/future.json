@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:31:02.079Z",
+  "generatedAt": "2026-12-31T08:32:45.788Z",
   "horizonDays": 90,
   "cursors": {
     "7": 60,
@@ -184,14 +184,14 @@
     "genieyonghan": 60,
     "giant": 22,
     "goaraho": 60,
-    "gonghyeonjin": 22,
-    "gosu": 22,
-    "gsseven": 22,
-    "gudiho": 60,
-    "gukbo": 60,
-    "gull": 22,
-    "gundam": 22,
-    "gunsannaksi": 22,
+    "gonghyeonjin": 60,
+    "gosu": 60,
+    "gsseven": 60,
+    "gudiho": 22,
+    "gukbo": 22,
+    "gull": 60,
+    "gundam": 60,
+    "gunsannaksi": 60,
     "gyeongjuho": 22,
     "haemaho": 22,
     "hanareum": 22,
@@ -8649,8 +8649,8 @@
       "species": "우럭·열기",
       "tide": "8물",
       "status": "open",
-      "statusText": "인해호 바로예약 어종이 변경될 수 있습니다★출조에 필요한 모든 물품은 출조점에 있습니다★자세한 출조안내는 출조 전일 17시경 정실장이 카톡으로 발송합니다☎문의:깡슨장010.5480.6040 / 정실장010.9882.3088밴드https://band.us/@inhaefishing 어종 : 우럭,열기 / 생미끼,선상,어초,침선 운항시간 : 05:00 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리9명예약/11명",
-      "seatsLeft": 9,
+      "statusText": "인해호 바로예약 어종이 변경될 수 있습니다★출조에 필요한 모든 물품은 출조점에 있습니다★자세한 출조안내는 출조 전일 17시경 정실장이 카톡으로 발송합니다☎문의:깡슨장010.5480.6040 / 정실장010.9882.3088밴드https://band.us/@inhaefishing 어종 : 우럭,열기 / 생미끼,선상,어초,침선 운항시간 : 05:00 ~ 16:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리8명예약/12명",
+      "seatsLeft": 8,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
@@ -25860,8 +25860,8 @@
       "species": "우럭",
       "tide": "조금",
       "status": "open",
-      "statusText": "범고래호 (일정-1) 바로예약 어종 : 우럭 / 선상,어초,침선 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/4명",
-      "seatsLeft": 16,
+      "statusText": "범고래호 (일정-1) 바로예약 어종 : 우럭 / 선상,어초,침선 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리14명예약/6명",
+      "seatsLeft": 14,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
@@ -27056,8 +27056,8 @@
       "species": "우럭·열기",
       "tide": "조금",
       "status": "open",
-      "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
+      "statusText": "강남호 바로예약 어종 : 우럭,열기 / 똥침,생미끼,어초,침선 운항시간 : 05:00 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
       "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202701"
@@ -27371,8 +27371,8 @@
       "species": "광어·우럭",
       "tide": "조금",
       "status": "open",
-      "statusText": "신출항호 바로예약 어종 : 광어,우럭,노래미 / 똥침,생미끼,어초,흘림 찌낚시 운항시간 : 06:00 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/1명",
-      "seatsLeft": 16,
+      "statusText": "신출항호 바로예약 어종 : 광어,우럭,노래미 / 똥침,생미끼,어초,흘림 찌낚시 운항시간 : 06:00 ~ 17:30 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리15명예약/2명",
+      "seatsLeft": 15,
       "seatsTotal": 17,
       "price": null,
       "url": "https://gukbo.sunsang24.com/ship/schedule_fleet/202701"
@@ -32033,7 +32033,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -33586,7 +33586,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -35160,7 +35160,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -36714,7 +36714,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -38247,7 +38247,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -39863,7 +39863,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -41438,7 +41438,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -42950,7 +42950,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -44483,7 +44483,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -45510,8 +45510,8 @@
       "species": "가자미",
       "tide": "10물",
       "status": "open",
-      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리21명",
-      "seatsLeft": 21,
+      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명예약/1명",
+      "seatsLeft": 20,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202702"
@@ -45953,7 +45953,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -47423,7 +47423,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -49397,7 +49397,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -51455,7 +51455,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -52588,8 +52588,8 @@
       "species": "가자미",
       "tide": "14물",
       "status": "open",
-      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리5명예약/16명",
-      "seatsLeft": 5,
+      "statusText": "돌핀3호 바로예약 어종 : 어구가자미 운항시간 : 07:10 ~ 14:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리3명예약/18명",
+      "seatsLeft": 3,
       "seatsTotal": 21,
       "price": null,
       "url": "https://gonghyeonjin.sunsang24.com/ship/schedule_fleet/202702"
@@ -53637,7 +53637,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -55758,7 +55758,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -57895,7 +57895,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -59950,7 +59950,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -61901,7 +61901,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -64104,7 +64104,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -66385,9 +66385,9 @@
       "species": "우럭",
       "tide": "5물",
       "status": "open",
-      "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리16명예약/4명",
+      "seatsLeft": 16,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -68733,7 +68733,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -70917,7 +70917,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -72975,7 +72975,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -75075,7 +75075,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -77153,7 +77153,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -78725,7 +78725,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -80398,7 +80398,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -82138,7 +82138,7 @@
       "status": "open",
       "statusText": "임마누엘호 바로예약 어종 : 우럭 / 침선 운항시간 : 04:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://gunsannaksi.sunsang24.com/ship/schedule_fleet/202702"
     },
