@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:45:46.032Z",
+  "generatedAt": "2027-01-01T02:46:39.987Z",
   "horizonDays": 90,
   "cursors": {
     "7": 60,
@@ -223,13 +223,13 @@
     "madoross": 90,
     "manmul": 90,
     "marineho": 90,
-    "mfish": 60,
-    "miracle": 59,
+    "mfish": 90,
+    "miracle": 90,
     "muldori": 22,
-    "nara": 90,
-    "newhanlyo": 59,
+    "nara": 22,
+    "newhanlyo": 90,
     "newsky": 22,
-    "newtaejinho": 59,
+    "newtaejinho": 90,
     "ninedragon": 59,
     "np": 59,
     "nurifish": 22,
@@ -256,7 +256,7 @@
     "sinjinho": 59,
     "skyho": 59,
     "sseondeo": 59,
-    "myway": 90,
+    "myway": 22,
     "monster": 71,
     "ssfish": 71,
     "hifishing": 50,
@@ -99971,6 +99971,27 @@
       "seatsTotal": 21,
       "price": null,
       "url": "https://dragonfishing.sunsang24.com/ship/schedule_fleet/202703"
+    },
+    {
+      "siteId": "myway",
+      "siteName": "마이웨이호",
+      "boat": "마이웨이호",
+      "port": "인천 옹진 진두항",
+      "phone": "010-8539-9436",
+      "date": "2027-04-01",
+      "departAt": "06:00",
+      "meetingAt": "06:00",
+      "returnAt": "15:00",
+      "session": "종일",
+      "hours": 9,
+      "species": "주꾸미",
+      "tide": "1물",
+      "status": "open",
+      "statusText": "마이웨이호 바로예약 어종 : 주꾸미 / 루어 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://myway.sunsang24.com/ship/schedule_fleet/202704"
     }
   ]
 }
