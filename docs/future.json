@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:24:32.688Z",
+  "generatedAt": "2027-01-02T04:25:26.366Z",
   "horizonDays": 90,
   "cursors": {
     "7": 60,
@@ -221,13 +221,13 @@
     "luna": 58,
     "macgyver": 58,
     "madoross": 58,
-    "manmul": 22,
-    "marineho": 22,
-    "mfish": 22,
-    "miracle": 22,
+    "manmul": 58,
+    "marineho": 58,
+    "mfish": 58,
+    "miracle": 58,
     "muldori": 22,
-    "nara": 58,
-    "newhanlyo": 22,
+    "nara": 89,
+    "newhanlyo": 58,
     "newsky": 22,
     "newtaejinho": 22,
     "ninedragon": 22,
@@ -256,7 +256,7 @@
     "sinjinho": 22,
     "skyho": 22,
     "sseondeo": 22,
-    "myway": 58,
+    "myway": 89,
     "monster": 71,
     "ssfish": 71,
     "hifishing": 50,
@@ -25360,7 +25360,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -25379,8 +25379,8 @@
       "species": "우럭",
       "tide": "1물",
       "status": "open",
-      "statusText": "무야호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명",
-      "seatsLeft": 19,
+      "statusText": "무야호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/1명",
+      "seatsLeft": 18,
       "seatsTotal": 19,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
@@ -26871,7 +26871,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -28403,7 +28403,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -29894,7 +29894,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -31406,7 +31406,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -32980,7 +32980,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -34492,7 +34492,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -35983,7 +35983,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -37453,7 +37453,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -38881,7 +38881,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -40309,7 +40309,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -42262,7 +42262,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -44317,9 +44317,9 @@
       "species": "우럭",
       "tide": "13물",
       "status": "open",
-      "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
-      "seatsLeft": 20,
-      "seatsTotal": null,
+      "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리19명예약/1명",
+      "seatsLeft": 19,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -46438,7 +46438,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -48537,7 +48537,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -50632,7 +50632,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -52645,7 +52645,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -54533,7 +54533,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -56715,7 +56715,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -58956,7 +58956,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -61260,7 +61260,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -63423,7 +63423,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -65439,7 +65439,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -67518,7 +67518,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -69596,7 +69596,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -71126,7 +71126,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -72820,7 +72820,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -74518,7 +74518,7 @@
       "status": "open",
       "statusText": "뉴마린호 바로예약 어종 : 우럭 / 똥침,생미끼,어초 운항시간 : 05:00 ~ 16:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리20명",
       "seatsLeft": 20,
-      "seatsTotal": null,
+      "seatsTotal": 20,
       "price": null,
       "url": "https://marineho.sunsang24.com/ship/schedule_fleet/202702"
     },
@@ -75885,6 +75885,27 @@
       "seatsTotal": null,
       "price": null,
       "url": "https://nature.sunsang24.com/ship/schedule_fleet/202703"
+    },
+    {
+      "siteId": "myway",
+      "siteName": "마이웨이호",
+      "boat": "마이웨이호",
+      "port": "인천 옹진 진두항",
+      "phone": "010-8539-9436",
+      "date": "2027-03-01",
+      "departAt": "06:00",
+      "meetingAt": "06:00",
+      "returnAt": "15:00",
+      "session": "종일",
+      "hours": 9,
+      "species": "광어·우럭",
+      "tide": "조금",
+      "status": "open",
+      "statusText": "마이웨이호 바로예약 어종 : 광어,우럭 / 생미끼,선상 운항시간 : 06:00 ~ 15:00 예약완료 입금대기 취소대기 취소완료 예약대기 출조대기 남은자리18명예약/2명",
+      "seatsLeft": 18,
+      "seatsTotal": 20,
+      "price": null,
+      "url": "https://myway.sunsang24.com/ship/schedule_fleet/202703"
     },
     {
       "siteId": "taeanfishing",
